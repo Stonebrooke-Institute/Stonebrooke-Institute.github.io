@@ -72,7 +72,7 @@ A frozen 192-gene score with qualified external Group 3/4 M0 overall-survival su
 
 ## Preprints
 
-- **ES-002** — *Ewing sarcoma transcriptional states are continuous, near-independent axes rather than fixed subclones* — [PDF](preprints/ES-002/ES_002.pdf) · [LaTeX](preprints/ES-002/ES_002.zip)
+- **ES-002** — *Ewing sarcoma transcriptional states are continuous, near-independent axes rather than fixed subclones* — [PDF](preprints/ES-002/ES_002.pdf) · [LaTeX](preprints/ES-002/ES_002.zip) · [arXiv:2612.19117](https://arxiv.org/abs/2612.19117)
 - **ES-004** — *State-resolved RNA expression of candidate surface antigens in Ewing sarcoma* — [PDF](preprints/ES-004/ES_004.pdf) · [LaTeX](preprints/ES-004/preprint-ES-004.tex)
 - **ES-007** — *An exploration of JAK1/STAT6/GAS6/TAM expression module associated with relative doxorubicin resistance in Ewing sarcoma cell lines* — [PDF](preprints/ES-007/ES_007.pdf) · [LaTeX](preprints/ES-007/preprint-ES-007.tex)
 
