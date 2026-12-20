@@ -1,6 +1,6 @@
-# Bio Lab
+# Stonebrooke Institute for Life Sciences
 
-Bio Lab is an independent computational biology research organization. We use biological data, published research and reproducible computational methods to investigate unanswered questions in biology and human disease.
+Stonebrooke Institute for Life Sciences is an independent computational biology research organization. We use biological data, published research and reproducible computational methods to investigate unanswered questions in biology and human disease.
 
 ## What we aim to do
 
