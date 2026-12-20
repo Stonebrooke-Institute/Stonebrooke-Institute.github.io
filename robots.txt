@@ -1,5 +1,5 @@
-# robots.txt for Bio Lab (https://bio-lab-research.github.io/)
+# robots.txt for Stonebrooke Institute (https://stonebrooke-institute.github.io/)
 User-agent: *
 Allow: /
 
-Sitemap: https://bio-lab-research.github.io/sitemap.xml
+Sitemap: https://stonebrooke-institute.github.io/sitemap.xml
