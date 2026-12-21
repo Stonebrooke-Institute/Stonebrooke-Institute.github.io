@@ -4,7 +4,6 @@ title: "Open Problems & Roadmap — Bio Lab"
 description: "The exact biological questions and computational bottlenecks Bio Lab is tackling next — and what would unblock each one."
 permalink: /roadmap/
 ---
-
 # Open problems & roadmap
 
 Bio Lab works in the open, in public. These are the questions we are actively trying to answer, stated as precisely as we can — and, for each, the specific thing that would unblock progress. If you can supply a cohort, an assay, an annotation, or compute, this page is the fastest way to find the exact gap you could fill.

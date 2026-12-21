@@ -3,7 +3,6 @@ layout: default
 title: "Stonebrooke Institute for Life Sciences - Independent Computational Biology Research"
 description: "Stonebrooke Institute for Life Sciences is an independent computational biology research organization investigating protein dysfunction, disease progression, synthetic biological data and general biological discovery with reproducible computational methods."
 ---
-
 <section class="manifesto wrap">
   <p>Stonebrooke Institute for Life Sciences is an independent computational biology institute. We find real biological relationships - and prove them - with pre-registered computation, independent audits, and the honest recording of what fails.</p>
   <a class="arrowlink" href="#research">About the institute <span>&rarr;</span></a>
