@@ -1,6 +1,6 @@
 :root{
   --ink:#242521; --bone:#EDE6D6; --chalk:#B8B2A3; --dim:#8C8779; --claret:#A65A50;
-  --serif:"EB Garamond",Garamond,serif;
+  --serif:"Fraunces",Georgia,serif;
   --mono:"IBM Plex Mono",ui-monospace,monospace;
 }
 *{box-sizing:border-box;margin:0;padding:0}

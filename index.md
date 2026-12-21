@@ -1,6 +1,5 @@
 ---
 layout: default
-title: "Stonebrooke Institute for Life Sciences"
 description: "Stonebrooke Institute for Life Sciences is an independent computational biology research organization investigating protein dysfunction, disease progression, synthetic biological data and general biological discovery with reproducible computational methods."
 ---
 
