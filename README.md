@@ -32,4 +32,4 @@ Research-first and non-commercial. We begin with procured datasets and published
 
 ## Contact
 
-`rc1586@georgetown.edu`
+`research@stonebrookeinstitute.org`

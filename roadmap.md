@@ -49,5 +49,5 @@ permalink: /roadmap/
   </ul>
 
   <h2>Contact</h2>
-  <p><a class="u" href="mailto:rc1586@georgetown.edu">rc1586@georgetown.edu</a> - especially if you hold a cohort, an assay, an annotation, or compute that matches a gap above.</p>
+  <p><a class="u" href="mailto:research@stonebrookeinstitute.org">research@stonebrookeinstitute.org</a> - especially if you hold a cohort, an assay, an annotation, or compute that matches a gap above.</p>
 </main>
