@@ -17,6 +17,11 @@ description: "Stonebrooke Institute for Life Sciences is an independent computat
   <a class="u mono" href="#research">About the institute</a>
 </section>
 
+<section class="engraving">
+  <img src="{{ '/assets/img/haeckel-calcispongiae.png' | relative_url }}" alt="Calcareous sponges, plate from Ernst Haeckel's Kunstformen der Natur">
+  <div class="wrap credit mono">Ernst Haeckel &middot; Kunstformen der Natur &middot; Calcispongiae, 1904 &middot; scan: Internet Archive &middot; CC BY-SA 4.0</div>
+</section>
+
 <main id="research" class="wrap">
   <section class="section">
     <div class="hd"><h2>Research</h2><span class="label">Five permanent labs</span></div>
