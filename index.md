@@ -37,31 +37,31 @@ description: "Stonebrooke Institute for Life Sciences is an independent research
       <div class="item">
         <div class="plate">25/27</div>
         <div class="name">Biochemistry &amp; Structure</div>
-        <div class="cat">Protein engineering &middot; Lab I</div>
+        <div class="cat">Protein engineering &middot; Bramwell Lab</div>
         <div class="meta">DMS benchmarks where zero-shot structural scoring outperformed ConSurf</div>
       </div>
       <div class="item">
         <div class="plate">0.53</div>
         <div class="name">Virtual Cell</div>
-        <div class="cat">Perturbation &amp; circuit modelling &middot; Lab II</div>
+        <div class="cat">Perturbation &amp; circuit modelling &middot; Marloew Lab</div>
         <div class="meta">Measured reliability ceiling for single-cell perturbation transfer</div>
       </div>
       <div class="item">
         <div class="plate">2.2&times;</div>
         <div class="name">Oncology</div>
-        <div class="cat">Tumour states &amp; therapeutic vulnerabilities &middot; Lab III</div>
+        <div class="cat">Tumour states &amp; therapeutic vulnerabilities &middot; Harrowgate Lab</div>
         <div class="meta">In-sample vs external HR for one published glioma signature</div>
       </div>
       <div class="item">
         <div class="plate">504</div>
         <div class="name">Biological Data Infrastructure</div>
-        <div class="cat">Cohort provenance &amp; reference atlases &middot; Lab IV</div>
+        <div class="cat">Cohort provenance &amp; reference atlases &middot; Calderwick Lab</div>
         <div class="meta">Clinical and molecular cohorts mapped in our deduplicated provenance ledger</div>
       </div>
       <div class="item">
         <div class="plate">1.51</div>
         <div class="name">Immunology</div>
-        <div class="cat">Tumour-immune circuits &amp; neoantigen design &middot; Lab V</div>
+        <div class="cat">Tumour-immune circuits &amp; neoantigen design &middot; Fenmoor Lab</div>
         <div class="meta">Checkpoint-inhibitor non-benefit signal in IMvigor210 (p 0.0029; preliminary, control inconclusive)</div>
       </div>
     </div>
