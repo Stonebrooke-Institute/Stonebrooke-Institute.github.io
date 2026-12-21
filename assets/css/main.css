@@ -95,6 +95,14 @@ footer{border-top:1px solid rgba(237,230,214,.14);padding:26px 0 36px;color:var(
 
 /* jakobsen-style index pages */
 .newpage{padding:110px 0 80px}
+.newpage .stmt{font-size:clamp(30px,4.4vw,60px);line-height:1.1;margin:36px 0 56px;max-width:1150px}
+.newpage h2{font-weight:400;font-size:30px;margin:60px 0 18px}
+.newpage h3{font-weight:400;font-size:24px;margin:30px 0 6px}
+.newpage p{color:var(--chalk);max-width:72ch;margin-bottom:10px}
+.newpage .q{border-bottom:1px solid rgba(237,230,214,.12);padding:18px 0 22px;max-width:900px}
+.newpage .q strong{color:var(--bone);font-weight:400}
+.newpage ul{padding-left:20px;margin:12px 0}
+.newpage li{color:var(--chalk);margin-bottom:8px}
 .lede{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;margin-bottom:86px}
 .tally{font-size:clamp(30px,3.8vw,52px);line-height:1.15}
 .tally .dim{color:var(--dim)}

@@ -1,41 +1,53 @@
 ---
 layout: default
-title: "Open Problems & Roadmap — Stonebrooke Institute for Life Sciences"
-description: "The exact biological questions and computational bottlenecks Stonebrooke Institute for Life Sciences is tackling next — and what would unblock each one."
+title: "Open Problems & Roadmap"
+description: "The exact biological questions and computational bottlenecks Stonebrooke Institute for Life Sciences is tackling next - and what would unblock each one."
 permalink: /roadmap/
 ---
-# Open problems & roadmap
 
-Stonebrooke Institute for Life Sciences works in the open, in public. These are the questions we are actively trying to answer, stated as precisely as we can — and, for each, the specific thing that would unblock progress. If you can supply a cohort, an assay, an annotation, or compute, this page is the fastest way to find the exact gap you could fill.
+<main class="wrap newpage">
+  <div class="label mono">Open problems</div>
+  <p class="stmt">These are the questions we are actively trying to answer, stated as precisely as we can - and for each, the specific thing that would unblock progress.</p>
 
-## Cancer states: from association to mechanism
+  <div class="searchbar">Search by disease, assay, cohort or compute &mdash; index</div>
 
-**What drives the medulloblastoma dissemination state?** A frozen 192-gene score (MB-H1) has qualified external survival support. The open problem is causal: which cell state or upstream driver produces it? *Unblocked by:* a partner cohort with ≥260 events and single-cell or spatial resolution (MB-EXP-1 design ready).
+  <div class="two">
+    <div>
+      <h2 style="margin-top:0">Find a gap you could fill</h2>
+      <p>If you can supply a cohort, an assay, an annotation, or compute, this page is the fastest way to find the exact gap you could fill. Most decisive experiments below are already designed and frozen; they wait on partners, data or compute, not on us.</p>
+    </div>
+    <div class="panel">Four bottlenecks &middot; partners &middot; annotations &middot; compute</div>
+  </div>
 
-**Is the gastric CD8/TGFB1 state causal, and is it druggable via TGFBR1?** The state survives external transport and T/NK-content adjustment. The decisive test is designed — donor-paired TGFBR1 blockade in primary gastric T/NK or organoid co-culture (STAD-EXP-2, ≥16 evaluable donors). *Unblocked by:* a partner wet lab.
+  <h2>Cancer states: from association to mechanism</h2>
 
-**Does the Ewing adaptive-resistance program transport?** Protective in the discovery cohort (EFS HR 0.539), directionally consistent but underpowered in independent cohorts (85 patients, 34 events). *Unblocked by:* an annotated independent Ewing cohort.
+  <div class="q"><strong>What drives the medulloblastoma dissemination state?</strong> A frozen 192-gene score (MB-H1) has qualified external survival support. The open problem is causal: which cell state or upstream driver produces it? <span class="mono">Unblocked by</span> a partner cohort with &ge;260 events and single-cell or spatial resolution (MB-EXP-1 design ready).</div>
 
-**Peripheral T-cell lymphoma annotation.** A 98-event cohort exists publicly without per-sample subtype or IPI. *Unblocked by:* the custodian releasing those annotations.
+  <div class="q"><strong>Is the gastric CD8/TGFB1 state causal, and is it druggable via TGFBR1?</strong> The state survives external transport and T/NK-content adjustment. The decisive test is designed - donor-paired TGFBR1 blockade in primary gastric T/NK or organoid co-culture (STAD-EXP-2, &ge;16 evaluable donors). <span class="mono">Unblocked by</span> a partner wet lab.</div>
 
-## Structural biochemistry: variant to structure to rescue
+  <div class="q"><strong>Does the Ewing adaptive-resistance program transport?</strong> Protective in the discovery cohort (EFS HR 0.539), directionally consistent but underpowered in independent cohorts (85 patients, 34 events). <span class="mono">Unblocked by</span> an annotated independent Ewing cohort.</div>
 
-**Does compound rescue of arylsulfatase A depend on variant class?** We have classified 263 variants by measured stability and activity (47 stable-but-dead among them) and frozen a four-arm, native-3′UTR partner experiment (L9-EXP-1 pilot → EXP-2). A new structure-based rule now predicts activity from active-site distance and stability from burial. *Unblocked by:* an assay partner running the pilot.
+  <div class="q"><strong>Peripheral T-cell lymphoma annotation.</strong> A 98-event cohort exists publicly without per-sample subtype or IPI. <span class="mono">Unblocked by</span> the custodian releasing those annotations.</div>
 
-**Where does AlphaFold confidently disagree with experiment?** For proteins across our portfolios (the two-state protein TGM2, the agonist-bound receptor TBXA2R, FLI1's ETS domain, the Fields sickle-cell complexes), confident-but-discordant regions are candidate functional conformations and cryptic pockets. *Unblocked by:* nothing — this atlas is running now.
+  <h2>Structural biochemistry: variant to structure to rescue</h2>
 
-**Where exactly does backbone tracing break in a cryo-EM map?** With resolution and noise graded independently on synthetic ground truth (SD-004, running now), the output is a phase-boundary curve in the (resolution, SNR) plane and the mechanism that predicts it residue by residue. *Unblocked by:* nothing — running on our own GPU.
+  <div class="q"><strong>Does compound rescue of arylsulfatase A depend on variant class?</strong> We have classified 263 variants by measured stability and activity (47 stable-but-dead among them) and frozen a four-arm, native-3&prime;UTR partner experiment (L9-EXP-1 pilot &rarr; EXP-2). A structure-based rule predicts activity from active-site distance and stability from burial. <span class="mono">Unblocked by</span> an assay partner running the pilot.</div>
 
-## Synthetic data with known ground truth
+  <div class="q"><strong>Where does AlphaFold confidently disagree with experiment?</strong> Across our portfolios (the two-state protein TGM2, the agonist-bound receptor TBXA2R, FLI1's ETS domain, the Fields sickle-cell complexes), confident-but-discordant regions are candidate functional conformations and cryptic pockets. <span class="mono">Unblocked by</span> nothing - this atlas runs in-house.</div>
 
-**Can generators be trusted?** We build synthetic single-cell, proteogenomic, cohort, and now cryo-EM datasets, and grade each by whether a frozen, unmodified pipeline recovers known findings in held-out real data. *Unblocked by:* collaborators willing to run their frozen pipelines against our generators.
+  <div class="q"><strong>Where exactly does backbone tracing break in a cryo-EM map?</strong> With resolution and noise graded independently on synthetic ground truth (SD-004), the output is a phase-boundary curve in the (resolution, SNR) plane and the mechanism that predicts it residue by residue. <span class="mono">Unblocked by</span> nothing - runs on our own GPU.</div>
 
-## The bottlenecks, stated plainly
+  <h2>Synthetic data with known ground truth</h2>
 
-- **Partner cohorts and wet labs.** Several decisive experiments are designed and frozen; they wait on partners, not on us.
-- **Annotations.** Public cohorts missing subtype/IPI-style fields cap entire portfolios at 98 events or fewer.
-- **Compute.** One GPU node. The synthetic-data and structure programs are sized to it; larger questions wait on sponsors.
+  <div class="q"><strong>Can generators be trusted?</strong> We build synthetic single-cell, proteogenomic, cohort, and cryo-EM datasets, and grade each by whether a frozen, unmodified pipeline recovers known findings in held-out real data. <span class="mono">Unblocked by</span> collaborators willing to run their frozen pipelines against our generators.</div>
 
-## Contact
+  <h2>The bottlenecks, stated plainly</h2>
+  <ul>
+    <li><strong style="color:var(--bone);font-weight:400">Partner cohorts and wet labs.</strong> Several decisive experiments are designed and frozen; they wait on partners, not on us.</li>
+    <li><strong style="color:var(--bone);font-weight:400">Annotations.</strong> Public cohorts missing subtype/IPI-style fields cap entire portfolios at 98 events or fewer.</li>
+    <li><strong style="color:var(--bone);font-weight:400">Compute.</strong> One GPU node. The synthetic-data and structure programs are sized to it; larger questions wait on sponsors.</li>
+  </ul>
 
-`rc1586@georgetown.edu` — especially if you hold a cohort, an assay, an annotation, or compute that matches a gap above.
+  <h2>Contact</h2>
+  <p><a class="u" href="mailto:rc1586@georgetown.edu">rc1586@georgetown.edu</a> - especially if you hold a cohort, an assay, an annotation, or compute that matches a gap above.</p>
+</main>
