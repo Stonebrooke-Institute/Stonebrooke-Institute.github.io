@@ -15,9 +15,18 @@ permalink: /translation/
 
   <h2>Data &amp; benchmark licensing</h2>
   <p>We license derived assets only - deduplicated cohort annotations, provenance maps, benchmark definitions and calibrated synthetic datasets - to organizations developing biological AI models. We never resell raw public data. Every licence states what is included, what stays with us, and what the underlying data terms allow.</p>
+  <p>Typical packages: a provenance-annotated cohort set with an independence map and data dictionary; a benchmark package (definition, baseline results, evaluation script); or a synthetic-data licence scoped to a named claim class. Custom curation agreements are possible.</p>
 
   <h2>Independent diligence &amp; evaluation</h2>
   <p>We run pre-registered, out-of-sample evaluations for R&amp;D teams and life-sciences investors assessing candidate biomarkers, perturbation models and target-discovery platforms: does the claim replicate on genuinely independent cohorts, and what survives transport.</p>
+
+  <h2>Start a conversation</h2>
+  <p>Email <span class="mono">research@stonebrookeinstitute.org</span> or <span class="mono">partnerships@stonebrookeinstitute.org</span> with:</p>
+  <ul>
+    <li>your question in one sentence, and the decision it informs;</li>
+    <li>the data or model you would bring;</li>
+    <li>what a useful deliverable would look like to you.</li>
+  </ul>
 
   <h2>How an engagement works</h2>
   <ul>
