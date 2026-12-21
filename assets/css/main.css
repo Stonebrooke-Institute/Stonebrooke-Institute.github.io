@@ -23,7 +23,7 @@ header{padding:26px 0}
 .bar nav a{color:var(--chalk)}
 .bar nav a:hover{color:var(--bone)}
 .bar .util{display:flex;gap:28px;justify-content:flex-end}
-.bar .util a{color:var(--chalk)}
+.bar .util a{color:var(--chalk);font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
 .bar .util a:hover{color:var(--bone)}
 .wordmark{font-family:var(--serif);font-size:13px;letter-spacing:.3em;text-transform:uppercase;white-space:nowrap;color:var(--bone)}
 
@@ -75,6 +75,23 @@ header{padding:26px 0}
 footer{border-top:1px solid rgba(237,230,214,.14);padding:26px 0 36px;color:var(--dim)}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot a:hover{color:var(--bone)}
+
+/* subpages */
+.subpage{padding:110px 0 80px}
+.pagehead{margin-bottom:56px}
+.pagehead h1{font-weight:400;font-size:clamp(36px,5.4vw,76px);line-height:1.05;letter-spacing:-.01em;max-width:18ch}
+.subpage h2{font-weight:400;font-size:30px;margin:46px 0 12px}
+.subpage h3{font-weight:400;font-size:24px;margin:32px 0 8px}
+.subpage p,.subpage li{max-width:72ch;color:var(--chalk)}
+.subpage a{color:var(--bone);text-decoration:underline;text-underline-offset:5px}
+.subpage a:hover{color:var(--claret)}
+.subpage table{width:100%;border-collapse:collapse;margin:18px 0}
+.subpage th,.subpage td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid rgba(237,230,214,.14);vertical-align:top}
+.subpage th{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--chalk);font-weight:400}
+.subpage code{font-family:var(--mono);font-size:14px;color:var(--bone)}
+.subpage ul,.subpage ol{padding-left:22px;margin:10px 0}
+.subpage blockquote{border-left:1px solid rgba(237,230,214,.2);padding-left:20px;color:var(--chalk)}
+.subpage hr{border:0;border-top:1px solid rgba(237,230,214,.14);margin:36px 0}
 
 @media (max-width:860px){
   .wrap{padding:0 22px}

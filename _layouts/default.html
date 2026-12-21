@@ -17,13 +17,12 @@
   </div>
 </header>
 
-{{ content }}
+{% if page.url == '/' %}{{ content }}{% else %}<main class="wrap subpage"><div class="pagehead"><h1>{{ page.title }}</h1></div>{{ content }}</main>{% endif %}
 
 <footer>
   <div class="wrap foot">
     <span class="mono">Stonebrooke Institute for Life Sciences</span>
-    <span class="mono"><a href="mailto:rc1586@georgetown.edu">rc1586@georgetown.edu</a> &middot; <a href="https://github.com/Stonebrooke-Institute">GitHub</a></span>
-    <span class="mono">Set in EB Garamond &amp; IBM Plex Mono &middot; MMXXVI</span>
+    <span class="mono"><a href="https://github.com/Stonebrooke-Institute">GitHub</a> &middot; MMXXVI</span>
   </div>
 </footer>
 </body>
