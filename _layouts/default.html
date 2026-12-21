@@ -1,32 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ site.lang | default: 'en' }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title | default: 'Stonebrooke Institute for Life Sciences' }}</title>
+{% seo %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 </head>
 <body>
-
 <header>
   <div class="wrap bar">
-    <nav class="mono"><a href="/">Research</a><a href="/preprints/">Publications</a></nav>
+    <nav><a href="/">Research</a><a href="/preprints/">Publications</a></nav>
     <div class="wordmark">Stonebrooke Institute</div>
-    <div class="util mono"><a href="/data/">Data</a><a href="/roadmap/">Roadmap</a><a href="/#contact">Contact</a></div>
+    <div class="util"><a href="/data/">Data</a><a href="/roadmap/">Roadmap</a><a href="/#contact">Contact</a></div>
   </div>
 </header>
 
 {{ content }}
 
-<footer id="contact">
-  <div class="wrap colophon mono">
-    <span>Stonebrooke Institute for Life Sciences &middot; Independent computational biology</span>
-    <span><a href="mailto:rc1586@georgetown.edu">rc1586@georgetown.edu</a> &middot; <a href="https://github.com/Stonebrooke-Institute">GitHub</a></span>
-    <span>Set in EB Garamond &amp; IBM Plex Mono &middot; MMXXVI</span>
+<footer>
+  <div class="wrap foot">
+    <span class="mono">Stonebrooke Institute for Life Sciences</span>
+    <span class="mono"><a href="mailto:rc1586@georgetown.edu">rc1586@georgetown.edu</a> &middot; <a href="https://github.com/Stonebrooke-Institute">GitHub</a></span>
+    <span class="mono">Set in EB Garamond &amp; IBM Plex Mono &middot; MMXXVI</span>
   </div>
 </footer>
-
 </body>
 </html>
