@@ -115,14 +115,6 @@ footer{border-top:1px solid rgba(237,230,214,.14);padding:26px 0 36px;color:var(
 .entry .name{font-size:24px;line-height:1.2;margin-bottom:8px}
 .entry .cat{color:var(--chalk)}
 
-/* engraved plate */
-.engraving{padding:60px 0 0;overflow:hidden}
-.engraving img{width:100%;height:240px;object-fit:cover;object-position:center 35%;display:block;filter:invert(1) grayscale(1);opacity:.22;mix-blend-mode:screen}
-.engraving .credit{padding-top:18px;color:var(--dim)}
-.grid .plate-img{padding:0;position:relative;overflow:hidden}
-.grid .plate-img img{width:100%;height:100%;object-fit:cover;filter:invert(1) grayscale(1);opacity:.55}
-.grid .plate-img .pnum{position:absolute;left:18px;bottom:14px;font-family:var(--mono);font-size:clamp(24px,2.6vw,34px);color:var(--bone);letter-spacing:.06em}
-
 @media (max-width:860px){
   .wrap{padding:0 22px}
   .bar{grid-template-columns:1fr;gap:14px;justify-items:start}

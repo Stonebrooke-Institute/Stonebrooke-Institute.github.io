@@ -17,11 +17,6 @@ description: "Stonebrooke Institute for Life Sciences is an independent computat
   <a class="u mono" href="#research">About the institute</a>
 </section>
 
-<section class="engraving">
-  <img src="{{ '/assets/img/haeckel-calcispongiae.png' | relative_url }}" alt="Calcareous sponges, plate from Ernst Haeckel's Kunstformen der Natur">
-  <div class="wrap credit mono">Ernst Haeckel &middot; Kunstformen der Natur &middot; Calcispongiae, 1904 &middot; scan: Internet Archive &middot; CC BY-SA 4.0</div>
-</section>
-
 <main id="research" class="wrap">
   <section class="section">
     <div class="hd"><h2>Research</h2><span class="label">Five permanent labs</span></div>
@@ -33,7 +28,7 @@ description: "Stonebrooke Institute for Life Sciences is an independent computat
         <div class="meta">Variant effects against measured truth</div>
       </div>
       <div class="item">
-        <div class="plate plate-img"><img src="{{ '/assets/img/haeckel-calcispongiae.png' | relative_url }}" alt="" style="object-position:18% 30%"><span class="pnum">0.53</span></div>
+        <div class="plate">0.53</div>
         <div class="name">Virtual Cell</div>
         <div class="cat">Programmes &middot; Lab II</div>
         <div class="meta">What makes a perturbation model trustworthy</div>
@@ -51,7 +46,7 @@ description: "Stonebrooke Institute for Life Sciences is an independent computat
         <div class="meta">Which validations are really independent</div>
       </div>
       <div class="item">
-        <div class="plate plate-img"><img src="{{ '/assets/img/haeckel-calcispongiae.png' | relative_url }}" alt="" style="object-position:72% 62%"><span class="pnum">&minus;0.66</span></div>
+        <div class="plate">&minus;0.66</div>
         <div class="name">Immune States</div>
         <div class="cat">Immunology &middot; Lab V</div>
         <div class="meta">Tumour-immune states as measurable objects</div>
