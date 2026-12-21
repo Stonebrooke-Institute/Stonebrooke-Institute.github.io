@@ -1,57 +1,32 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
-  <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: 'Stonebrooke Institute for Life Sciences' }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
 </head>
 <body>
-  <div class="wrapper">
-    <header class="site-header">
-      {% if page.url == '/' %}
-      <h1 class="site-title"><a href="{{ '/' | relative_url }}">Bio Lab</a></h1>
-      {% else %}
-      <p class="site-title"><a href="{{ '/' | relative_url }}">Bio Lab</a></p>
-      {% endif %}
-      <nav class="site-nav">
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/roadmap/' | relative_url }}">Roadmap</a>
-        <a href="https://github.com/bio-lab-research">GitHub</a>
-        <a href="mailto:rc1586@georgetown.edu">Contact</a>
-      </nav>
-    </header>
 
-    <section>
-      {{ content }}
-    </section>
-
-    <footer class="site-footer">
-      <div class="footer-top">
-        <div class="footer-about">
-          <p>Bio Lab is an independent computational biology research organization focused on protein dysfunction, disease progression, and synthetic biological data — bringing pre-registered computation to questions in cancer and structural biochemistry. <a href="{{ '/roadmap/' | relative_url }}">Learn more</a></p>
-        </div>
-        <div class="footer-elsewhere">
-          <span class="footer-label">Elsewhere</span>
-          <a href="https://github.com/bio-lab-research">GitHub</a>
-          <a href="{{ '/' | relative_url }}#preprints">Preprints</a>
-          <a href="mailto:rc1586@georgetown.edu">Email</a>
-        </div>
-      </div>
-
-      <nav class="footer-nav">
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/roadmap/' | relative_url }}">Roadmap</a>
-        <a href="https://github.com/bio-lab-research">GitHub</a>
-        <a href="mailto:rc1586@georgetown.edu">Contact</a>
-      </nav>
-
-      <div class="footer-bottom">
-        <span>© 2026 Bio Lab</span>
-        <span>Independent · Open preprints</span>
-      </div>
-    </footer>
+<header>
+  <div class="wrap bar">
+    <nav class="mono"><a href="#research">Research</a><a href="#publications">Publications</a></nav>
+    <div class="wordmark">Stonebrooke Institute</div>
+    <div class="util mono"><a href="#data">Data</a><a href="#contact">Contact</a></div>
   </div>
+</header>
+
+{{ content }}
+
+<footer id="contact">
+  <div class="wrap colophon mono">
+    <span>Stonebrooke Institute for Life Sciences &middot; Independent computational biology</span>
+    <span><a href="mailto:rc1586@georgetown.edu">rc1586@georgetown.edu</a> &middot; <a href="https://github.com/Stonebrooke-Institute">GitHub</a></span>
+    <span>Set in EB Garamond &amp; IBM Plex Mono &middot; MMXXVI</span>
+  </div>
+</footer>
+
 </body>
 </html>
