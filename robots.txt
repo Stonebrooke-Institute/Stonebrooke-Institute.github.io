@@ -1,5 +1,5 @@
-# robots.txt for Stonebrooke Institute (https://stonebrooke-institute.github.io/)
+# robots.txt for Stonebrooke Institute (https://stonebrookeinstitute.org/)
 User-agent: *
 Allow: /
 
-Sitemap: https://stonebrooke-institute.github.io/sitemap.xml
+Sitemap: https://stonebrookeinstitute.org/sitemap.xml
