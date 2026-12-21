@@ -93,6 +93,20 @@ footer{border-top:1px solid rgba(237,230,214,.14);padding:26px 0 36px;color:var(
 .subpage blockquote{border-left:1px solid rgba(237,230,214,.2);padding-left:20px;color:var(--chalk)}
 .subpage hr{border:0;border-top:1px solid rgba(237,230,214,.14);margin:36px 0}
 
+/* jakobsen-style index pages */
+.newpage{padding:110px 0 80px}
+.lede{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;margin-bottom:86px}
+.tally{font-size:clamp(30px,3.8vw,52px);line-height:1.15}
+.tally .dim{color:var(--dim)}
+.tally .count{font-size:.72em}
+.desc{color:var(--chalk);max-width:46ch;padding-top:10px}
+.searchbar{border:1px solid rgba(237,230,214,.25);padding:15px 18px;color:var(--dim);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 70px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.two .panel{border:1px solid rgba(237,230,214,.16);min-height:420px;display:flex;align-items:center;justify-content:center;color:var(--dim);font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.entry .num{font-family:var(--mono);font-size:clamp(30px,3.4vw,46px);color:var(--bone);margin-bottom:12px}
+.entry .name{font-size:24px;line-height:1.2;margin-bottom:8px}
+.entry .cat{color:var(--chalk)}
+
 @media (max-width:860px){
   .wrap{padding:0 22px}
   .bar{grid-template-columns:1fr;gap:14px;justify-items:start}
