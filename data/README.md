@@ -1,6 +1,6 @@
-# Bio Lab — public data
+# Stonebrooke Institute for Life Sciences — public data
 
-Cleaned, de-identified data and machine-readable results that accompany Bio Lab preprints. All input data are public (GEO); no controlled-access or patient-level data are included.
+Cleaned, de-identified data and machine-readable results that accompany Stonebrooke Institute for Life Sciences preprints. All input data are public (GEO); no controlled-access or patient-level data are included.
 
 ## Contents
 
