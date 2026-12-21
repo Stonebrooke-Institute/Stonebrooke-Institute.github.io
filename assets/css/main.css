@@ -122,3 +122,8 @@ footer{border-top:1px solid rgba(237,230,214,.14);padding:26px 0 36px;color:var(
   .contact .cols{grid-template-columns:1fr}
   .band .nums{grid-template-columns:repeat(2,1fr)}
 }
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--bone);color:var(--ink);padding:10px 14px;z-index:100}
+.skip:focus{left:10px;top:10px}
+footer{color:var(--chalk)}
+.foot a{color:var(--chalk)}
