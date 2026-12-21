@@ -12,10 +12,19 @@ description: "Stonebrooke Institute for Life Sciences is an independent research
 </section>
 
 <section class="statement wrap">
-  <span class="label">Vision</span>
-  <p class="big">Mapping complex biology to design better medicines.</p>
-  <p style="max-width:72ch">Stonebrooke Institute is an independent research organization working across protein design, cellular modeling, and oncology. We build predictive models of human disease, validate biological targets against independent patient cohorts, and translate discoveries into therapeutics and foundational datasets.</p>
-  <p style="max-width:72ch">Modern biology generates data faster than it produces lasting medicines. Too many promising computational targets fail when tested in real patients because the underlying models were built on noisy, overlapping, or incomplete clinical records. Stonebrooke exists to close that gap: we combine large-scale biological modeling with strict empirical validation to find causal disease mechanisms, engineer targeted therapeutics, and build clean data infrastructure that holds up in the clinic.</p>
+  <span class="label">Mission</span>
+  <p class="big">To make biological discovery trustworthy &mdash; and to use it to design better medicines.</p>
+  <p style="max-width:72ch">Biology now produces claims faster than it can check them. Stonebrooke is an independent research institute that discovers biological states and mechanisms, designs the models and datasets that make them usable, and tests both against independent patient cohorts &mdash; so what we publish about disease holds up when someone else tests it. We work in the open where we can, and publish what fails as carefully as what works.</p>
+  <span class="label" style="display:block;margin-top:56px">Where we are going</span>
+  <ul style="max-width:72ch;padding-left:20px;color:var(--chalk);margin-top:20px">
+    <li style="margin-bottom:10px">A virtual cell you can trust: models of cellular response whose limits are measured, not assumed.</li>
+    <li style="margin-bottom:10px">A map of disease states across human cancer: every state we can find, and where it transports.</li>
+    <li style="margin-bottom:10px">Medicines designed from state maps: targets and neoantigens chosen because a state says so.</li>
+    <li style="margin-bottom:10px">A theory of learning in circuit form: connectome-constrained laws that predict plasticity across animals.</li>
+    <li style="margin-bottom:10px">Clean data for everyone: a public provenance map of the literature's cohorts.</li>
+  </ul>
+  <span class="label" style="display:block;margin-top:56px">How our work is checked</span>
+  <p style="max-width:72ch">Every claim is pre-registered before it is tested, fixed in a hashed design the analysis refuses to run without. A separate reviewer independently re-derives the numbers from the records. Bars are never moved after seeing data, and negatives are published with the same care as positives. Stonebrooke is an independent research and translation institute running five permanent programmes on one shared computational foundation.</p>
   <a class="u mono" href="#research">Explore our research</a>
   &nbsp;&nbsp;<a class="u mono" href="#contact">Partner with us</a>
 </section>

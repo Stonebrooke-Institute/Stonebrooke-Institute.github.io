@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none">
+  <rect width="96" height="96" fill="#242521"/>
+  <circle cx="48" cy="48" r="40" stroke="#EDE6D6" stroke-width="1.4"/>
+  <circle cx="48" cy="48" r="31" stroke="#EDE6D6" stroke-width="0.6"/>
+  <text x="48" y="53" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#EDE6D6">S I</text>
+  <text x="48" y="69" text-anchor="middle" font-family="monospace" font-size="6" letter-spacing="2" fill="#A65A50">MMXXVI</text>
+</svg>
