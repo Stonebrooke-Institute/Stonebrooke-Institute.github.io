@@ -1,16 +1,14 @@
 ---
 layout: default
 title: "Journal"
+lede: "Notes from the institute."
 description: "Notes and essays from Stonebrooke Institute on computational biology, evidence and method."
 permalink: /journal/
 ---
 
-<div class="newpage">
-  <div class="label mono">Journal</div>
-  <p class="stmt">Notes from the institute.</p>
-
+<article class="note">
   <h2>On measuring trust</h2>
-  <p class="mono" style="color:var(--dim)">2026-12-21</p>
+  <div class="date">2026-12-21</div>
 
   <p>Biology has never had more claims, and it has rarely had fewer reasons to believe any particular one. The tools that now write a plausible paragraph about a disease will write a plausible analysis of it too, and the two are getting harder to tell apart. What is scarce is not generation. It is the ability to say, of one specific claim: this one holds, here is why, and here is where it stops holding.</p>
 
@@ -19,4 +17,4 @@ permalink: /journal/
   <p>None of this is novel as an ideal. It is novel as a practice, at scale, by a group that generates its own hypotheses. The bet behind Stonebrooke is that the institutes which survive the next decade of biological AI will be the ones whose claims can be trusted when the volume is too large to check by hand. We intend to be one of them.</p>
 
   <p>More notes will follow as the programmes run: what we found, what we killed, and what we changed our minds about.</p>
-</div>
+</article>
