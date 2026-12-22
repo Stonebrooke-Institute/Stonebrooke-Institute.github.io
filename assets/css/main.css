@@ -127,3 +127,5 @@ footer{border-top:1px solid rgba(237,230,214,.14);padding:26px 0 36px;color:var(
 .skip:focus{left:10px;top:10px}
 footer{color:var(--chalk)}
 .foot a{color:var(--chalk)}
+
+.chiprow{color:var(--claret);margin:6px 0 26px}
