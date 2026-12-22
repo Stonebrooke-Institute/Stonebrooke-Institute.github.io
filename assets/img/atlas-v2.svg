@@ -1,0 +1,704 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 860" role="img" aria-label="Atlas graph of diseases, cohorts and papers" style="width:100%;height:auto;display:block;border:1px solid rgba(237,230,214,.10)">
+<rect width="1280" height="860" fill="#242521"/>
+<line x1="640.0" y1="100.0" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="656.2" y1="100.3" x2="665.8" y2="241.7" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="672.3" y1="101.3" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="688.3" y1="103.0" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="704.3" y1="105.3" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="720.1" y1="108.3" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="735.8" y1="111.9" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="751.2" y1="116.2" x2="570.6" y2="276.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="766.5" y1="121.0" x2="570.6" y2="276.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="781.5" y1="126.6" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="796.2" y1="132.7" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="810.6" y1="139.4" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="824.6" y1="146.7" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="838.3" y1="154.6" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="851.6" y1="163.0" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="864.5" y1="172.0" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="876.9" y1="181.5" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="888.8" y1="191.5" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="900.2" y1="201.9" x2="665.8" y2="241.7" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="911.1" y1="212.9" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="921.5" y1="224.2" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="931.2" y1="236.0" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="940.4" y1="248.2" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="949.0" y1="260.7" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="957.0" y1="273.6" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="964.3" y1="286.8" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="971.0" y1="300.3" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="977.0" y1="314.0" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="982.4" y1="328.0" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="987.0" y1="342.2" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="991.0" y1="356.6" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="994.2" y1="371.1" x2="665.8" y2="241.7" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="996.7" y1="385.7" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="998.6" y1="400.4" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="999.6" y1="415.2" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="1000.0" y1="430.0" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="999.6" y1="444.8" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="998.6" y1="459.6" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="996.7" y1="474.3" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="994.2" y1="488.9" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="991.0" y1="503.4" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="987.0" y1="517.8" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="982.4" y1="532.0" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="977.0" y1="546.0" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="971.0" y1="559.7" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="964.3" y1="573.2" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="957.0" y1="586.4" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="949.0" y1="599.3" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="940.4" y1="611.8" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="931.2" y1="624.0" x2="570.6" y2="276.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="921.5" y1="635.8" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="911.1" y1="647.1" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="900.2" y1="658.1" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="888.8" y1="668.5" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="876.9" y1="678.5" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="864.5" y1="688.0" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="851.6" y1="697.0" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="838.3" y1="705.4" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="824.6" y1="713.3" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="810.6" y1="720.6" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="796.2" y1="727.3" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="781.5" y1="733.4" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="766.5" y1="739.0" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="751.2" y1="743.8" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="735.8" y1="748.1" x2="570.6" y2="276.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="720.1" y1="751.7" x2="570.6" y2="276.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="704.3" y1="754.7" x2="665.8" y2="241.7" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="688.3" y1="757.0" x2="665.8" y2="241.7" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="672.3" y1="758.7" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="656.2" y1="759.7" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="640.0" y1="760.0" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="623.8" y1="759.7" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="607.7" y1="758.7" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="591.7" y1="757.0" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="575.7" y1="754.7" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="559.9" y1="751.7" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="544.2" y1="748.1" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="528.8" y1="743.8" x2="570.6" y2="276.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="513.5" y1="739.0" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="498.5" y1="733.4" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="483.8" y1="727.3" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="469.4" y1="720.6" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="455.4" y1="713.3" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="441.7" y1="705.4" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="428.4" y1="697.0" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="415.5" y1="688.0" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="403.1" y1="678.5" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="391.2" y1="668.5" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="379.8" y1="658.1" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="368.9" y1="647.1" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="358.5" y1="635.8" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="348.8" y1="624.0" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="339.6" y1="611.8" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="331.0" y1="599.3" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="323.0" y1="586.4" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="315.7" y1="573.2" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="309.0" y1="559.7" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="303.0" y1="546.0" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="297.6" y1="532.0" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="293.0" y1="517.8" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="289.0" y1="503.4" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="285.8" y1="488.9" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="283.3" y1="474.3" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="281.4" y1="459.6" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="280.4" y1="444.8" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="280.0" y1="430.0" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="280.4" y1="415.2" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="281.4" y1="400.4" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="283.3" y1="385.7" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="285.8" y1="371.1" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="289.0" y1="356.6" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="293.0" y1="342.2" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="297.6" y1="328.0" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="303.0" y1="314.0" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="309.0" y1="300.3" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="315.7" y1="286.8" x2="665.8" y2="241.7" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="323.0" y1="273.6" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="331.0" y1="260.7" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="339.6" y1="248.2" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="348.8" y1="236.0" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="358.5" y1="224.2" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="368.9" y1="212.9" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="379.8" y1="201.9" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="391.2" y1="191.5" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="403.1" y1="181.5" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="415.5" y1="172.0" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="428.4" y1="163.0" x2="570.6" y2="276.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="441.7" y1="154.6" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="455.4" y1="146.7" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="469.4" y1="139.4" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="483.8" y1="132.7" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="498.5" y1="126.6" x2="611.5" y2="255.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="513.5" y1="121.0" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="528.8" y1="116.2" x2="629.1" y2="249.3" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="544.2" y1="111.9" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="559.9" y1="108.3" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="575.7" y1="105.3" x2="656.5" y2="243.1" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="591.7" y1="103.0" x2="665.8" y2="241.7" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="607.7" y1="101.3" x2="675.2" y2="240.8" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<line x1="623.8" y1="100.3" x2="684.6" y2="240.2" stroke="#A65A50" stroke-opacity="0.55" stroke-width="1.0"/>
+<circle cx="640.0" cy="100.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="656.2" cy="100.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="672.3" cy="101.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="688.3" cy="103.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="704.3" cy="105.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="720.1" cy="108.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="735.8" cy="111.9" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="751.2" cy="116.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="766.5" cy="121.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="781.5" cy="126.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="796.2" cy="132.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="810.6" cy="139.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="824.6" cy="146.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="838.3" cy="154.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="851.6" cy="163.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="864.5" cy="172.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="876.9" cy="181.5" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="888.8" cy="191.5" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="900.2" cy="201.9" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="911.1" cy="212.9" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="921.5" cy="224.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="931.2" cy="236.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="940.4" cy="248.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="949.0" cy="260.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="957.0" cy="273.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="964.3" cy="286.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="971.0" cy="300.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="977.0" cy="314.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="982.4" cy="328.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="987.0" cy="342.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="991.0" cy="356.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="994.2" cy="371.1" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="996.7" cy="385.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="998.6" cy="400.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="999.6" cy="415.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="1000.0" cy="430.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="999.6" cy="444.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="998.6" cy="459.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="996.7" cy="474.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="994.2" cy="488.9" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="991.0" cy="503.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="987.0" cy="517.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="982.4" cy="532.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="977.0" cy="546.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="971.0" cy="559.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="964.3" cy="573.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="957.0" cy="586.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="949.0" cy="599.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="940.4" cy="611.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="931.2" cy="624.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="921.5" cy="635.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="911.1" cy="647.1" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="900.2" cy="658.1" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="888.8" cy="668.5" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="876.9" cy="678.5" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="864.5" cy="688.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="851.6" cy="697.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="838.3" cy="705.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="824.6" cy="713.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="810.6" cy="720.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="796.2" cy="727.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="781.5" cy="733.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="766.5" cy="739.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="751.2" cy="743.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="735.8" cy="748.1" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="720.1" cy="751.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="704.3" cy="754.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="688.3" cy="757.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="672.3" cy="758.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="656.2" cy="759.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="640.0" cy="760.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="623.8" cy="759.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="607.7" cy="758.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="591.7" cy="757.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="575.7" cy="754.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="559.9" cy="751.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="544.2" cy="748.1" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="528.8" cy="743.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="513.5" cy="739.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="498.5" cy="733.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="483.8" cy="727.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="469.4" cy="720.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="455.4" cy="713.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="441.7" cy="705.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="428.4" cy="697.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="415.5" cy="688.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="403.1" cy="678.5" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="391.2" cy="668.5" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="379.8" cy="658.1" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="368.9" cy="647.1" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="358.5" cy="635.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="348.8" cy="624.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="339.6" cy="611.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="331.0" cy="599.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="323.0" cy="586.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="315.7" cy="573.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="309.0" cy="559.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="303.0" cy="546.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="297.6" cy="532.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="293.0" cy="517.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="289.0" cy="503.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="285.8" cy="488.9" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="283.3" cy="474.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="281.4" cy="459.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="280.4" cy="444.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="280.0" cy="430.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="280.4" cy="415.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="281.4" cy="400.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="283.3" cy="385.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="285.8" cy="371.1" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="289.0" cy="356.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="293.0" cy="342.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="297.6" cy="328.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="303.0" cy="314.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="309.0" cy="300.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="315.7" cy="286.8" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="323.0" cy="273.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="331.0" cy="260.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="339.6" cy="248.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="348.8" cy="236.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="358.5" cy="224.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="368.9" cy="212.9" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="379.8" cy="201.9" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="391.2" cy="191.5" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="403.1" cy="181.5" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="415.5" cy="172.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="428.4" cy="163.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="441.7" cy="154.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="455.4" cy="146.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="469.4" cy="139.4" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="483.8" cy="132.7" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="498.5" cy="126.6" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="513.5" cy="121.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="528.8" cy="116.2" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="544.2" cy="111.9" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="559.9" cy="108.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="575.7" cy="105.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="591.7" cy="103.0" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="607.7" cy="101.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="623.8" cy="100.3" r="2.3" fill="#EDE6D6" fill-opacity="0.85"/>
+<circle cx="640.0" cy="100.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="656.2" cy="100.3" r="3.2" fill="#EDE6D6"/>
+<circle cx="672.3" cy="101.3" r="3.2" fill="#EDE6D6"/>
+<circle cx="688.3" cy="103.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="704.3" cy="105.3" r="3.2" fill="#EDE6D6"/>
+<circle cx="720.1" cy="108.3" r="2.4" fill="#EDE6D6"/>
+<circle cx="735.8" cy="111.9" r="3.2" fill="#EDE6D6"/>
+<circle cx="751.2" cy="116.2" r="2.4" fill="#EDE6D6"/>
+<circle cx="766.5" cy="121.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="781.5" cy="126.6" r="2.4" fill="#EDE6D6"/>
+<circle cx="796.2" cy="132.7" r="2.4" fill="#EDE6D6"/>
+<circle cx="810.6" cy="139.4" r="3.2" fill="#EDE6D6"/>
+<circle cx="824.6" cy="146.7" r="3.2" fill="#EDE6D6"/>
+<circle cx="838.3" cy="154.6" r="3.2" fill="#EDE6D6"/>
+<circle cx="851.6" cy="163.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="864.5" cy="172.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="876.9" cy="181.5" r="2.4" fill="#EDE6D6"/>
+<circle cx="888.8" cy="191.5" r="2.4" fill="#EDE6D6"/>
+<circle cx="900.2" cy="201.9" r="2.4" fill="#EDE6D6"/>
+<circle cx="911.1" cy="212.9" r="2.4" fill="#EDE6D6"/>
+<circle cx="921.5" cy="224.2" r="3.2" fill="#EDE6D6"/>
+<circle cx="931.2" cy="236.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="940.4" cy="248.2" r="3.2" fill="#EDE6D6"/>
+<circle cx="949.0" cy="260.7" r="2.4" fill="#EDE6D6"/>
+<circle cx="957.0" cy="273.6" r="3.2" fill="#EDE6D6"/>
+<circle cx="964.3" cy="286.8" r="2.4" fill="#EDE6D6"/>
+<circle cx="971.0" cy="300.3" r="3.2" fill="#EDE6D6"/>
+<circle cx="977.0" cy="314.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="982.4" cy="328.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="987.0" cy="342.2" r="2.4" fill="#EDE6D6"/>
+<circle cx="991.0" cy="356.6" r="3.2" fill="#EDE6D6"/>
+<circle cx="994.2" cy="371.1" r="2.4" fill="#EDE6D6"/>
+<circle cx="996.7" cy="385.7" r="3.2" fill="#EDE6D6"/>
+<circle cx="998.6" cy="400.4" r="2.4" fill="#EDE6D6"/>
+<circle cx="999.6" cy="415.2" r="3.2" fill="#EDE6D6"/>
+<circle cx="1000.0" cy="430.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="999.6" cy="444.8" r="2.4" fill="#EDE6D6"/>
+<circle cx="998.6" cy="459.6" r="3.2" fill="#EDE6D6"/>
+<circle cx="996.7" cy="474.3" r="2.4" fill="#EDE6D6"/>
+<circle cx="994.2" cy="488.9" r="2.4" fill="#EDE6D6"/>
+<circle cx="991.0" cy="503.4" r="3.2" fill="#EDE6D6"/>
+<circle cx="987.0" cy="517.8" r="3.2" fill="#EDE6D6"/>
+<circle cx="982.4" cy="532.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="977.0" cy="546.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="971.0" cy="559.7" r="3.2" fill="#EDE6D6"/>
+<circle cx="964.3" cy="573.2" r="3.2" fill="#EDE6D6"/>
+<circle cx="957.0" cy="586.4" r="3.2" fill="#EDE6D6"/>
+<circle cx="949.0" cy="599.3" r="2.4" fill="#EDE6D6"/>
+<circle cx="940.4" cy="611.8" r="2.4" fill="#EDE6D6"/>
+<circle cx="931.2" cy="624.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="921.5" cy="635.8" r="3.2" fill="#EDE6D6"/>
+<circle cx="911.1" cy="647.1" r="2.4" fill="#EDE6D6"/>
+<circle cx="900.2" cy="658.1" r="3.2" fill="#EDE6D6"/>
+<circle cx="888.8" cy="668.5" r="3.2" fill="#EDE6D6"/>
+<circle cx="876.9" cy="678.5" r="2.4" fill="#EDE6D6"/>
+<circle cx="864.5" cy="688.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="851.6" cy="697.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="838.3" cy="705.4" r="2.4" fill="#EDE6D6"/>
+<circle cx="824.6" cy="713.3" r="3.2" fill="#EDE6D6"/>
+<circle cx="810.6" cy="720.6" r="2.4" fill="#EDE6D6"/>
+<circle cx="796.2" cy="727.3" r="3.2" fill="#EDE6D6"/>
+<circle cx="781.5" cy="733.4" r="2.4" fill="#EDE6D6"/>
+<circle cx="766.5" cy="739.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="751.2" cy="743.8" r="3.2" fill="#EDE6D6"/>
+<circle cx="735.8" cy="748.1" r="2.4" fill="#EDE6D6"/>
+<circle cx="720.1" cy="751.7" r="2.4" fill="#EDE6D6"/>
+<circle cx="704.3" cy="754.7" r="2.4" fill="#EDE6D6"/>
+<circle cx="688.3" cy="757.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="672.3" cy="758.7" r="2.4" fill="#EDE6D6"/>
+<circle cx="656.2" cy="759.7" r="3.2" fill="#EDE6D6"/>
+<circle cx="640.0" cy="760.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="623.8" cy="759.7" r="3.2" fill="#EDE6D6"/>
+<circle cx="607.7" cy="758.7" r="3.2" fill="#EDE6D6"/>
+<circle cx="591.7" cy="757.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="575.7" cy="754.7" r="3.2" fill="#EDE6D6"/>
+<circle cx="559.9" cy="751.7" r="3.2" fill="#EDE6D6"/>
+<circle cx="544.2" cy="748.1" r="2.4" fill="#EDE6D6"/>
+<circle cx="528.8" cy="743.8" r="2.4" fill="#EDE6D6"/>
+<circle cx="513.5" cy="739.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="498.5" cy="733.4" r="2.4" fill="#EDE6D6"/>
+<circle cx="483.8" cy="727.3" r="3.2" fill="#EDE6D6"/>
+<circle cx="469.4" cy="720.6" r="3.2" fill="#EDE6D6"/>
+<circle cx="455.4" cy="713.3" r="2.4" fill="#EDE6D6"/>
+<circle cx="441.7" cy="705.4" r="2.4" fill="#EDE6D6"/>
+<circle cx="428.4" cy="697.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="415.5" cy="688.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="403.1" cy="678.5" r="2.4" fill="#EDE6D6"/>
+<circle cx="391.2" cy="668.5" r="2.4" fill="#EDE6D6"/>
+<circle cx="379.8" cy="658.1" r="2.4" fill="#EDE6D6"/>
+<circle cx="368.9" cy="647.1" r="3.2" fill="#EDE6D6"/>
+<circle cx="358.5" cy="635.8" r="2.4" fill="#EDE6D6"/>
+<circle cx="348.8" cy="624.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="339.6" cy="611.8" r="2.4" fill="#EDE6D6"/>
+<circle cx="331.0" cy="599.3" r="2.4" fill="#EDE6D6"/>
+<circle cx="323.0" cy="586.4" r="2.4" fill="#EDE6D6"/>
+<circle cx="315.7" cy="573.2" r="2.4" fill="#EDE6D6"/>
+<circle cx="309.0" cy="559.7" r="2.4" fill="#EDE6D6"/>
+<circle cx="303.0" cy="546.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="297.6" cy="532.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="293.0" cy="517.8" r="2.4" fill="#EDE6D6"/>
+<circle cx="289.0" cy="503.4" r="3.2" fill="#EDE6D6"/>
+<circle cx="285.8" cy="488.9" r="3.2" fill="#EDE6D6"/>
+<circle cx="283.3" cy="474.3" r="3.2" fill="#EDE6D6"/>
+<circle cx="281.4" cy="459.6" r="2.4" fill="#EDE6D6"/>
+<circle cx="280.4" cy="444.8" r="2.4" fill="#EDE6D6"/>
+<circle cx="280.0" cy="430.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="280.4" cy="415.2" r="2.4" fill="#EDE6D6"/>
+<circle cx="281.4" cy="400.4" r="2.4" fill="#EDE6D6"/>
+<circle cx="283.3" cy="385.7" r="3.2" fill="#EDE6D6"/>
+<circle cx="285.8" cy="371.1" r="2.4" fill="#EDE6D6"/>
+<circle cx="289.0" cy="356.6" r="3.2" fill="#EDE6D6"/>
+<circle cx="293.0" cy="342.2" r="2.4" fill="#EDE6D6"/>
+<circle cx="297.6" cy="328.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="303.0" cy="314.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="309.0" cy="300.3" r="3.2" fill="#EDE6D6"/>
+<circle cx="315.7" cy="286.8" r="3.2" fill="#EDE6D6"/>
+<circle cx="323.0" cy="273.6" r="2.4" fill="#EDE6D6"/>
+<circle cx="331.0" cy="260.7" r="2.4" fill="#EDE6D6"/>
+<circle cx="339.6" cy="248.2" r="2.4" fill="#EDE6D6"/>
+<circle cx="348.8" cy="236.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="358.5" cy="224.2" r="2.4" fill="#EDE6D6"/>
+<circle cx="368.9" cy="212.9" r="2.4" fill="#EDE6D6"/>
+<circle cx="379.8" cy="201.9" r="2.4" fill="#EDE6D6"/>
+<circle cx="391.2" cy="191.5" r="2.4" fill="#EDE6D6"/>
+<circle cx="403.1" cy="181.5" r="2.4" fill="#EDE6D6"/>
+<circle cx="415.5" cy="172.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="428.4" cy="163.0" r="3.2" fill="#EDE6D6"/>
+<circle cx="441.7" cy="154.6" r="2.4" fill="#EDE6D6"/>
+<circle cx="455.4" cy="146.7" r="2.4" fill="#EDE6D6"/>
+<circle cx="469.4" cy="139.4" r="2.4" fill="#EDE6D6"/>
+<circle cx="483.8" cy="132.7" r="2.4" fill="#EDE6D6"/>
+<circle cx="498.5" cy="126.6" r="2.4" fill="#EDE6D6"/>
+<circle cx="513.5" cy="121.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="528.8" cy="116.2" r="2.4" fill="#EDE6D6"/>
+<circle cx="544.2" cy="111.9" r="2.4" fill="#EDE6D6"/>
+<circle cx="559.9" cy="108.3" r="2.4" fill="#EDE6D6"/>
+<circle cx="575.7" cy="105.3" r="2.4" fill="#EDE6D6"/>
+<circle cx="591.7" cy="103.0" r="2.4" fill="#EDE6D6"/>
+<circle cx="607.7" cy="101.3" r="2.4" fill="#EDE6D6"/>
+<circle cx="623.8" cy="100.3" r="2.4" fill="#EDE6D6"/>
+<circle cx="640.0" cy="100.0" r="7" fill="#A65A50"/>
+<text x="640.0" y="88.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">CHCC</text>
+<circle cx="656.2" cy="100.3" r="7" fill="#A65A50"/>
+<text x="656.2" y="88.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">COG-D9803</text>
+<circle cx="672.3" cy="101.3" r="7" fill="#A65A50"/>
+<text x="672.3" y="89.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">E-MTAB-1205</text>
+<circle cx="688.3" cy="103.0" r="7" fill="#A65A50"/>
+<text x="688.3" y="91.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">E-MTAB-1216</text>
+<circle cx="704.3" cy="105.3" r="7" fill="#A65A50"/>
+<text x="704.3" y="93.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">E-MTAB-179</text>
+<circle cx="720.1" cy="108.3" r="7" fill="#A65A50"/>
+<text x="720.1" y="96.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">E-MTAB-8248</text>
+<circle cx="735.8" cy="111.9" r="7" fill="#A65A50"/>
+<text x="735.8" y="99.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">EGAS-1308</text>
+<circle cx="751.2" cy="116.2" r="7" fill="#A65A50"/>
+<text x="751.2" y="104.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">EWING-COG-EUROW-85</text>
+<circle cx="766.5" cy="121.0" r="7" fill="#A65A50"/>
+<text x="766.5" y="109.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">EWING-HELSINKI-44</text>
+<circle cx="781.5" cy="126.6" r="7" fill="#A65A50"/>
+<text x="781.5" y="114.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GEO-TARGET</text>
+<circle cx="796.2" cy="132.7" r="7" fill="#A65A50"/>
+<text x="796.2" y="120.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE101425</text>
+<circle cx="810.6" cy="139.4" r="7" fill="#A65A50"/>
+<text x="810.6" y="127.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE10186</text>
+<circle cx="824.6" cy="146.7" r="7" fill="#A65A50"/>
+<text x="824.6" y="134.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE103479</text>
+<circle cx="838.3" cy="154.6" r="7" fill="#A65A50"/>
+<text x="838.3" y="142.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE106584</text>
+<circle cx="851.6" cy="163.0" r="7" fill="#A65A50"/>
+<text x="851.6" y="151.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE116174</text>
+<circle cx="864.5" cy="172.0" r="7" fill="#A65A50"/>
+<text x="864.5" y="160.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE120572</text>
+<circle cx="876.9" cy="181.5" r="7" fill="#A65A50"/>
+<text x="876.9" y="169.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE121513</text>
+<circle cx="888.8" cy="191.5" r="7" fill="#A65A50"/>
+<text x="888.8" y="179.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE126209</text>
+<circle cx="900.2" cy="201.9" r="7" fill="#A65A50"/>
+<text x="900.2" y="189.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE135517</text>
+<circle cx="911.1" cy="212.9" r="7" fill="#A65A50"/>
+<text x="911.1" y="200.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE13576</text>
+<circle cx="921.5" cy="224.2" r="7" fill="#A65A50"/>
+<text x="921.5" y="212.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE14333</text>
+<circle cx="931.2" cy="236.0" r="7" fill="#A65A50"/>
+<text x="931.2" y="224.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE14359</text>
+<circle cx="940.4" cy="248.2" r="7" fill="#A65A50"/>
+<text x="940.4" y="236.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE144269</text>
+<circle cx="949.0" cy="260.7" r="7" fill="#A65A50"/>
+<text x="949.0" y="248.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE14520</text>
+<circle cx="957.0" cy="273.6" r="7" fill="#A65A50"/>
+<text x="957.0" y="261.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE14539</text>
+<circle cx="964.3" cy="286.8" r="7" fill="#A65A50"/>
+<text x="964.3" y="274.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE152048</text>
+<circle cx="971.0" cy="300.3" r="7" fill="#A65A50"/>
+<text x="971.0" y="288.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE154540</text>
+<circle cx="977.0" cy="314.0" r="7" fill="#A65A50"/>
+<text x="977.0" y="302.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE16091</text>
+<circle cx="982.4" cy="328.0" r="7" fill="#A65A50"/>
+<text x="982.4" y="316.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE16091+GSE39055</text>
+<circle cx="987.0" cy="342.2" r="7" fill="#A65A50"/>
+<text x="987.0" y="330.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE16091+GSE39058</text>
+<circle cx="991.0" cy="356.6" r="7" fill="#A65A50"/>
+<text x="991.0" y="344.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE162454</text>
+<circle cx="994.2" cy="371.1" r="7" fill="#A65A50"/>
+<text x="994.2" y="359.1" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE16382</text>
+<circle cx="996.7" cy="385.7" r="7" fill="#A65A50"/>
+<text x="996.7" y="373.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE16476</text>
+<circle cx="998.6" cy="400.4" r="7" fill="#A65A50"/>
+<text x="998.6" y="388.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE16757</text>
+<circle cx="999.6" cy="415.2" r="7" fill="#A65A50"/>
+<text x="999.6" y="403.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE17536</text>
+<circle cx="1000.0" cy="430.0" r="7" fill="#A65A50"/>
+<text x="1000.0" y="418.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE17537</text>
+<circle cx="999.6" cy="444.8" r="7" fill="#A65A50"/>
+<text x="999.6" y="432.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE17538</text>
+<circle cx="998.6" cy="459.6" r="7" fill="#A65A50"/>
+<text x="998.6" y="447.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE17703</text>
+<circle cx="996.7" cy="474.3" r="7" fill="#A65A50"/>
+<text x="996.7" y="462.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE181559</text>
+<circle cx="994.2" cy="488.9" r="7" fill="#A65A50"/>
+<text x="994.2" y="476.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE21257</text>
+<circle cx="991.0" cy="503.4" r="7" fill="#A65A50"/>
+<text x="991.0" y="491.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE213331</text>
+<circle cx="987.0" cy="517.8" r="7" fill="#A65A50"/>
+<text x="987.0" y="505.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE28460</text>
+<circle cx="982.4" cy="532.0" r="7" fill="#A65A50"/>
+<text x="982.4" y="520.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE28814</text>
+<circle cx="977.0" cy="546.0" r="7" fill="#A65A50"/>
+<text x="977.0" y="534.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE30378</text>
+<circle cx="971.0" cy="559.7" r="7" fill="#A65A50"/>
+<text x="971.0" y="547.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE31595</text>
+<circle cx="964.3" cy="573.2" r="7" fill="#A65A50"/>
+<text x="964.3" y="561.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE32981</text>
+<circle cx="957.0" cy="586.4" r="7" fill="#A65A50"/>
+<text x="957.0" y="574.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE33113</text>
+<circle cx="949.0" cy="599.3" r="7" fill="#A65A50"/>
+<text x="949.0" y="587.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE33382</text>
+<circle cx="940.4" cy="611.8" r="7" fill="#A65A50"/>
+<text x="940.4" y="599.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE33383</text>
+<circle cx="931.2" cy="624.0" r="7" fill="#A65A50"/>
+<text x="931.2" y="612.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE34620</text>
+<circle cx="921.5" cy="635.8" r="7" fill="#A65A50"/>
+<text x="921.5" y="623.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE34861</text>
+<circle cx="911.1" cy="647.1" r="7" fill="#A65A50"/>
+<text x="911.1" y="635.1" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE36001</text>
+<circle cx="900.2" cy="658.1" r="7" fill="#A65A50"/>
+<text x="900.2" y="646.1" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE37892</text>
+<circle cx="888.8" cy="668.5" r="7" fill="#A65A50"/>
+<text x="888.8" y="656.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE38832</text>
+<circle cx="876.9" cy="678.5" r="7" fill="#A65A50"/>
+<text x="876.9" y="666.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE39040+GSE39055</text>
+<circle cx="864.5" cy="688.0" r="7" fill="#A65A50"/>
+<text x="864.5" y="676.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE39055</text>
+<circle cx="851.6" cy="697.0" r="7" fill="#A65A50"/>
+<text x="851.6" y="685.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE39055+GSE21257</text>
+<circle cx="838.3" cy="705.4" r="7" fill="#A65A50"/>
+<text x="838.3" y="693.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE39058</text>
+<circle cx="824.6" cy="713.3" r="7" fill="#A65A50"/>
+<text x="824.6" y="701.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE39084</text>
+<circle cx="810.6" cy="720.6" r="7" fill="#A65A50"/>
+<text x="810.6" y="708.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE39582</text>
+<circle cx="796.2" cy="727.3" r="7" fill="#A65A50"/>
+<text x="796.2" y="715.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE45547</text>
+<circle cx="781.5" cy="733.4" r="7" fill="#A65A50"/>
+<text x="781.5" y="721.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE48558</text>
+<circle cx="766.5" cy="739.0" r="7" fill="#A65A50"/>
+<text x="766.5" y="727.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE54236</text>
+<circle cx="751.2" cy="743.8" r="7" fill="#A65A50"/>
+<text x="751.2" y="731.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE60926</text>
+<circle cx="735.8" cy="748.1" r="7" fill="#A65A50"/>
+<text x="735.8" y="736.1" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE63155</text>
+<circle cx="720.1" cy="751.7" r="7" fill="#A65A50"/>
+<text x="720.1" y="739.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE63156</text>
+<circle cx="704.3" cy="754.7" r="7" fill="#A65A50"/>
+<text x="704.3" y="742.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE66533</text>
+<circle cx="688.3" cy="757.0" r="7" fill="#A65A50"/>
+<text x="688.3" y="745.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE68012</text>
+<circle cx="672.3" cy="758.7" r="7" fill="#A65A50"/>
+<text x="672.3" y="746.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE76427</text>
+<circle cx="656.2" cy="759.7" r="7" fill="#A65A50"/>
+<text x="656.2" y="747.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE79910</text>
+<circle cx="640.0" cy="760.0" r="7" fill="#A65A50"/>
+<text x="640.0" y="748.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE84057</text>
+<circle cx="623.8" cy="759.7" r="7" fill="#A65A50"/>
+<text x="623.8" y="747.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE84437</text>
+<circle cx="607.7" cy="758.7" r="7" fill="#A65A50"/>
+<text x="607.7" y="746.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE85047</text>
+<circle cx="591.7" cy="757.0" r="7" fill="#A65A50"/>
+<text x="591.7" y="745.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE89413</text>
+<circle cx="575.7" cy="754.7" r="7" fill="#A65A50"/>
+<text x="575.7" y="742.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE91061</text>
+<circle cx="559.9" cy="751.7" r="7" fill="#A65A50"/>
+<text x="559.9" y="739.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">GSE99671</text>
+<circle cx="544.2" cy="748.1" r="7" fill="#A65A50"/>
+<text x="544.2" y="736.1" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">ICGC-ALL-US</text>
+<circle cx="528.8" cy="743.8" r="7" fill="#A65A50"/>
+<text x="528.8" y="731.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">ICGC-BOCA-FR</text>
+<circle cx="513.5" cy="739.0" r="7" fill="#A65A50"/>
+<text x="513.5" y="727.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IMVIGOR210</text>
+<circle cx="498.5" cy="733.4" r="7" fill="#A65A50"/>
+<text x="498.5" y="721.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-26045137-DERIV</text>
+<circle cx="483.8" cy="727.3" r="7" fill="#A65A50"/>
+<text x="483.8" y="715.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-26045137-VAL</text>
+<circle cx="469.4" cy="720.6" r="7" fill="#A65A50"/>
+<text x="469.4" y="708.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-38933262</text>
+<circle cx="455.4" cy="713.3" r="7" fill="#A65A50"/>
+<text x="455.4" y="701.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-AL-S09</text>
+<circle cx="441.7" cy="705.4" r="7" fill="#A65A50"/>
+<text x="441.7" y="693.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-AL-S12</text>
+<circle cx="428.4" cy="697.0" r="7" fill="#A65A50"/>
+<text x="428.4" y="685.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-AL-S14</text>
+<circle cx="415.5" cy="688.0" r="7" fill="#A65A50"/>
+<text x="415.5" y="676.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-AL-S15</text>
+<circle cx="403.1" cy="678.5" r="7" fill="#A65A50"/>
+<text x="403.1" y="666.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-AL-S16</text>
+<circle cx="391.2" cy="668.5" r="7" fill="#A65A50"/>
+<text x="391.2" y="656.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-AL-S19</text>
+<circle cx="379.8" cy="658.1" r="7" fill="#A65A50"/>
+<text x="379.8" y="646.1" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-CR-S02</text>
+<circle cx="368.9" cy="647.1" r="7" fill="#A65A50"/>
+<text x="368.9" y="635.1" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-CR-S03</text>
+<circle cx="358.5" cy="635.8" r="7" fill="#A65A50"/>
+<text x="358.5" y="623.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-CR-S05</text>
+<circle cx="348.8" cy="624.0" r="7" fill="#A65A50"/>
+<text x="348.8" y="612.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-CR-S08</text>
+<circle cx="339.6" cy="611.8" r="7" fill="#A65A50"/>
+<text x="339.6" y="599.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-M01</text>
+<circle cx="331.0" cy="599.3" r="7" fill="#A65A50"/>
+<text x="331.0" y="587.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-M02</text>
+<circle cx="323.0" cy="586.4" r="7" fill="#A65A50"/>
+<text x="323.0" y="574.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-M03</text>
+<circle cx="315.7" cy="573.2" r="7" fill="#A65A50"/>
+<text x="315.7" y="561.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-M04</text>
+<circle cx="309.0" cy="559.7" r="7" fill="#A65A50"/>
+<text x="309.0" y="547.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-M05</text>
+<circle cx="303.0" cy="546.0" r="7" fill="#A65A50"/>
+<text x="303.0" y="534.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-M06</text>
+<circle cx="297.6" cy="532.0" r="7" fill="#A65A50"/>
+<text x="297.6" y="520.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-NB-S01</text>
+<circle cx="293.0" cy="517.8" r="7" fill="#A65A50"/>
+<text x="293.0" y="505.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-NB-S02</text>
+<circle cx="289.0" cy="503.4" r="7" fill="#A65A50"/>
+<text x="289.0" y="491.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-NB-S18</text>
+<circle cx="285.8" cy="488.9" r="7" fill="#A65A50"/>
+<text x="285.8" y="476.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-NB-S29</text>
+<circle cx="283.3" cy="474.3" r="7" fill="#A65A50"/>
+<text x="283.3" y="462.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-NB-S40</text>
+<circle cx="281.4" cy="459.6" r="7" fill="#A65A50"/>
+<text x="281.4" y="447.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-S05</text>
+<circle cx="280.4" cy="444.8" r="7" fill="#A65A50"/>
+<text x="280.4" y="432.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-S13</text>
+<circle cx="280.0" cy="430.0" r="7" fill="#A65A50"/>
+<text x="280.0" y="418.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-S26</text>
+<circle cx="280.4" cy="415.2" r="7" fill="#A65A50"/>
+<text x="280.4" y="403.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-S33</text>
+<circle cx="281.4" cy="400.4" r="7" fill="#A65A50"/>
+<text x="281.4" y="388.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">IN-HOUSE-S34</text>
+<circle cx="283.3" cy="385.7" r="7" fill="#A65A50"/>
+<text x="283.3" y="373.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">LIRI-JP</text>
+<circle cx="285.8" cy="371.1" r="7" fill="#A65A50"/>
+<text x="285.8" y="359.1" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">METALIHC</text>
+<circle cx="289.0" cy="356.6" r="7" fill="#A65A50"/>
+<text x="289.0" y="344.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">MP2PRT-ALL</text>
+<circle cx="293.0" cy="342.2" r="7" fill="#A65A50"/>
+<text x="293.0" y="330.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">NB-SEQC-498</text>
+<circle cx="297.6" cy="328.0" r="7" fill="#A65A50"/>
+<text x="297.6" y="316.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">PETACC-3</text>
+<circle cx="303.0" cy="314.0" r="7" fill="#A65A50"/>
+<text x="303.0" y="302.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">SEER</text>
+<circle cx="309.0" cy="300.3" r="7" fill="#A65A50"/>
+<text x="309.0" y="288.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">SG-BULK</text>
+<circle cx="315.7" cy="286.8" r="7" fill="#A65A50"/>
+<text x="315.7" y="274.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">SUN-YAT-SEN-IHC</text>
+<circle cx="323.0" cy="273.6" r="7" fill="#A65A50"/>
+<text x="323.0" y="261.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TARGET-ALL-P2</text>
+<circle cx="331.0" cy="260.7" r="7" fill="#A65A50"/>
+<text x="331.0" y="248.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TARGET-ALL-P3</text>
+<circle cx="339.6" cy="248.2" r="7" fill="#A65A50"/>
+<text x="339.6" y="236.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TARGET-ALL-POOLED</text>
+<circle cx="348.8" cy="236.0" r="7" fill="#A65A50"/>
+<text x="348.8" y="224.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TARGET-NBL</text>
+<circle cx="358.5" cy="224.2" r="7" fill="#A65A50"/>
+<text x="358.5" y="212.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TARGET-OS</text>
+<circle cx="368.9" cy="212.9" r="7" fill="#A65A50"/>
+<text x="368.9" y="200.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TARGET-OS+GTEX</text>
+<circle cx="379.8" cy="201.9" r="7" fill="#A65A50"/>
+<text x="379.8" y="189.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TCGA</text>
+<circle cx="391.2" cy="191.5" r="7" fill="#A65A50"/>
+<text x="391.2" y="179.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TCGA-CRC</text>
+<circle cx="403.1" cy="181.5" r="7" fill="#A65A50"/>
+<text x="403.1" y="169.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TCGA-GEO</text>
+<circle cx="415.5" cy="172.0" r="7" fill="#A65A50"/>
+<text x="415.5" y="160.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TCGA-LIHC</text>
+<circle cx="428.4" cy="163.0" r="7" fill="#A65A50"/>
+<text x="428.4" y="151.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TCGA-SARC</text>
+<circle cx="441.7" cy="154.6" r="7" fill="#A65A50"/>
+<text x="441.7" y="142.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">TREEHOUSE</text>
+<circle cx="455.4" cy="146.7" r="7" fill="#A65A50"/>
+<text x="455.4" y="134.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-38199212</text>
+<circle cx="469.4" cy="139.4" r="7" fill="#A65A50"/>
+<text x="469.4" y="127.4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-CR-S01</text>
+<circle cx="483.8" cy="132.7" r="7" fill="#A65A50"/>
+<text x="483.8" y="120.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-GEO-29678742</text>
+<circle cx="498.5" cy="126.6" r="7" fill="#A65A50"/>
+<text x="498.5" y="114.6" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-HCCDB18</text>
+<circle cx="513.5" cy="121.0" r="7" fill="#A65A50"/>
+<text x="513.5" y="109.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-ICGC</text>
+<circle cx="528.8" cy="116.2" r="7" fill="#A65A50"/>
+<text x="528.8" y="104.2" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-ICGC-CRC</text>
+<circle cx="544.2" cy="111.9" r="7" fill="#A65A50"/>
+<text x="544.2" y="99.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-NB-S09</text>
+<circle cx="559.9" cy="108.3" r="7" fill="#A65A50"/>
+<text x="559.9" y="96.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-NB-S35</text>
+<circle cx="575.7" cy="105.3" r="7" fill="#A65A50"/>
+<text x="575.7" y="93.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-OS-S29</text>
+<circle cx="591.7" cy="103.0" r="7" fill="#A65A50"/>
+<text x="591.7" y="91.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-TARGET-RMS</text>
+<circle cx="607.7" cy="101.3" r="7" fill="#A65A50"/>
+<text x="607.7" y="89.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-TCGA</text>
+<circle cx="623.8" cy="100.3" r="7" fill="#A65A50"/>
+<text x="623.8" y="88.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-TCGA-ALL</text>
+<text x="28" y="834" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#B8B2A3">STONEBROOKE ATLAS · 140 DISEASES · 140 COHORTS · 140 PAPERS</text>
+</svg>

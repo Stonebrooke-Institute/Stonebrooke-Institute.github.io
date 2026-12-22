@@ -21,6 +21,8 @@ permalink: /roadmap/
 
   <h2>Cancer states: from association to mechanism</h2>
 
+  <div class="chiprow mono">STATUS &middot; ACTIVE &middot; VALIDATION &middot; PARTNER-GATED IN PLACES</div>
+
   <div class="q"><strong>What drives the medulloblastoma dissemination state?</strong> A frozen 192-gene score (MB-H1) has qualified external survival support. The open problem is causal: which cell state or upstream driver produces it? <span class="mono">Unblocked by</span> a partner cohort with &ge;260 events and single-cell or spatial resolution (MB-EXP-1 design ready).</div>
 
   <div class="q"><strong>Is the gastric CD8/TGFB1 state causal, and is it druggable via TGFBR1?</strong> The state survives external transport and T/NK-content adjustment. The decisive test is designed - donor-paired TGFBR1 blockade in primary gastric T/NK or organoid co-culture (STAD-EXP-2, &ge;16 evaluable donors). <span class="mono">Unblocked by</span> a partner wet lab.</div>
@@ -31,6 +33,8 @@ permalink: /roadmap/
 
   <h2>Structural biochemistry: variant to structure to rescue</h2>
 
+  <div class="chiprow mono">STATUS &middot; ACTIVE &middot; IN-HOUSE</div>
+
   <div class="q"><strong>Does compound rescue of arylsulfatase A depend on variant class?</strong> We have classified 263 variants by measured stability and activity (47 stable-but-dead among them) and frozen a four-arm, native-3&prime;UTR partner experiment (L9-EXP-1 pilot &rarr; EXP-2). A structure-based rule predicts activity from active-site distance and stability from burial. <span class="mono">Unblocked by</span> an assay partner running the pilot.</div>
 
   <div class="q"><strong>Where does AlphaFold confidently disagree with experiment?</strong> Across our portfolios (the two-state protein TGM2, the agonist-bound receptor TBXA2R, FLI1's ETS domain, the Fields sickle-cell complexes), confident-but-discordant regions are candidate functional conformations and cryptic pockets. <span class="mono">Unblocked by</span> nothing - this atlas runs in-house.</div>
@@ -38,6 +42,8 @@ permalink: /roadmap/
   <div class="q"><strong>Where exactly does backbone tracing break in a cryo-EM map?</strong> With resolution and noise graded independently on synthetic ground truth (SD-004), the output is a phase-boundary curve in the (resolution, SNR) plane and the mechanism that predicts it residue by residue. <span class="mono">Unblocked by</span> nothing - runs on our own GPU.</div>
 
   <h2>Synthetic data with known ground truth</h2>
+
+  <div class="chiprow mono">STATUS &middot; ACTIVE &middot; OPEN FOR COLLABORATORS</div>
 
   <div class="q"><strong>Can generators be trusted?</strong> We build synthetic single-cell, proteogenomic, cohort, and cryo-EM datasets, and grade each by whether a frozen, unmodified pipeline recovers known findings in held-out real data. <span class="mono">Unblocked by</span> collaborators willing to run their frozen pipelines against our generators.</div>
 
