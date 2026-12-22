@@ -700,5 +700,5 @@
 <text x="607.7" y="89.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-TCGA</text>
 <circle cx="623.8" cy="100.3" r="5" fill="#A65A50"/>
 <text x="623.8" y="88.3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#EDE6D6">UNRESOLVED-TCGA-ALL</text>
-<text x="28" y="834" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#B8B2A3">STONEBROOKE ATLAS &middot; 140 DISEASES &middot; 140 COHORTS &middot; 140 PAPERS</text>
+<text x="28" y="834" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#B8B2A3">STONEBROOKE ATLAS · 140 DISEASES · 140 COHORTS · 140 PAPERS</text>
 </svg>
