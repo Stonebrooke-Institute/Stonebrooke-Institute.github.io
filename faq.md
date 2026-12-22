@@ -5,7 +5,7 @@ description: "Common questions about Stonebrooke Institute for Life Sciences."
 permalink: /faq/
 ---
 
-<main class="wrap newpage">
+<div class="newpage">
   <div class="label mono">FAQ</div>
   <p class="stmt">Questions we get.</p>
 
@@ -29,4 +29,4 @@ permalink: /faq/
 
   <h2>Is anything you publish medical advice?</h2>
   <p>No. Our work is research. Nothing here is a diagnosis, a treatment recommendation, or a clinical claim.</p>
-</main>
+</div>

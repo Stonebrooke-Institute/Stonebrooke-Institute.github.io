@@ -5,7 +5,7 @@ description: "What Stonebrooke Institute can and cannot do, stated plainly."
 permalink: /capabilities/
 ---
 
-<main class="wrap newpage">
+<div class="newpage">
   <div class="label mono">Capabilities</div>
   <p class="stmt">What we can do, what we cannot, and what we do about it.</p>
 
@@ -30,4 +30,4 @@ permalink: /capabilities/
 
   <h2>How we handle the limits</h2>
   <p>Each limit is labelled, never hidden: a data gate on every hypothesis, an explicit minimum detectable effect on every negative, and a partner route in <a href="/translation/">Translation</a> when an experiment is the only way forward.</p>
-</main>
+</div>

@@ -5,7 +5,7 @@ description: "The five research Initiatives of Stonebrooke Institute for Life Sc
 permalink: /programmes/
 ---
 
-<main class="wrap newpage">
+<div class="newpage">
   <div class="label mono">Programmes</div>
   <p class="stmt">Five Initiatives, one shared foundation.</p>
   <p>Each Initiative has a scientific question, a public record, and an explicit list of what it has not yet answered. Names come from the house register; the work is what matters.</p>
@@ -34,4 +34,4 @@ permalink: /programmes/
   <p><strong style="color:var(--bone);font-weight:400">The question:</strong> which tumour-immune states exist, what do they answer to, and do they predict therapy?</p>
   <p><strong style="color:var(--bone);font-weight:400">Built:</strong> a supported TGFB1 ligand-receptor circuit in gastric T/NK cells; the STAD-H1 state predicting TGFBR1-inhibitor sensitivity in gastric lines (compound-specific, not class-level); a subset-resolved state map; checkpoint blockade tested in IMvigor210 (response predicted, control inconclusive).</p>
   <p><strong style="color:var(--bone);font-weight:400">Open:</strong> the causal test (a partner experiment), spatial resolution, and independent drug-response cohorts.</p>
-</main>
+</div>

@@ -5,7 +5,7 @@ description: "Notes and essays from Stonebrooke Institute on computational biolo
 permalink: /journal/
 ---
 
-<main class="wrap newpage">
+<div class="newpage">
   <div class="label mono">Journal</div>
   <p class="stmt">Notes from the institute.</p>
 
@@ -19,4 +19,4 @@ permalink: /journal/
   <p>None of this is novel as an ideal. It is novel as a practice, at scale, by a group that generates its own hypotheses. The bet behind Stonebrooke is that the institutes which survive the next decade of biological AI will be the ones whose claims can be trusted when the volume is too large to check by hand. We intend to be one of them.</p>
 
   <p>More notes will follow as the programmes run: what we found, what we killed, and what we changed our minds about.</p>
-</main>
+</div>

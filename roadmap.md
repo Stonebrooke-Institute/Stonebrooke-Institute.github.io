@@ -5,7 +5,7 @@ description: "The exact biological questions and computational bottlenecks Stone
 permalink: /roadmap/
 ---
 
-<main class="wrap newpage">
+<div class="newpage">
   <div class="label mono">Open problems</div>
   <p class="stmt">These are the questions we are actively trying to answer, stated as precisely as we can - and for each, the specific thing that would unblock progress.</p>
 
@@ -56,4 +56,4 @@ permalink: /roadmap/
 
   <h2>Contact</h2>
   <p><a class="u" href="mailto:research@stonebrookeinstitute.org">research@stonebrookeinstitute.org</a> - especially if you hold a cohort, an assay, an annotation, or compute that matches a gap above.</p>
-</main>
+</div>

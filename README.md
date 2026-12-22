@@ -22,13 +22,13 @@ Stonebrooke Institute for Life Sciences is an independent computational biology 
 ## Research strata
 
 1. **Protein dysfunction and disease mechanisms.** Protein biology, intrinsically disordered proteins, fusion proteins and disease-associated protein dysfunction.
-3. **Disease progression and molecular-to-clinical translation.** Connecting molecular and cellular observations with disease development, progression and clinical outcomes.
+2. **Disease progression and molecular-to-clinical translation.** Connecting molecular and cellular observations with disease development, progression and clinical outcomes.
 3. **Synthetic biological data.** Biological data generation, statistical and biological fidelity, privacy and downstream utility.
 4. **General biological discovery.** Computational identification of previously unrecognized biological relationships that generate new, testable hypotheses.
 
 ## Status
 
-Research-first and non-commercial. We begin with procured datasets and published research, and pursue collaborations with universities, non-for-profits, academic laboratories and experimental research groups. Wet-lab infrastructure is a possible long-term expansion.
+Research-first and non-commercial. We begin with procured datasets and published research, and pursue collaborations with universities, nonprofits, academic laboratories and experimental research groups. Wet-lab infrastructure is a possible long-term expansion.
 
 ## Contact
 

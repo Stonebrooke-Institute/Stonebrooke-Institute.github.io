@@ -5,7 +5,7 @@ description: "Privacy note for Stonebrooke Institute for Life Sciences."
 permalink: /privacy/
 ---
 
-<main class="wrap newpage">
+<div class="newpage">
   <div class="label mono">Privacy</div>
   <p class="stmt">What this site does with your data.</p>
 
@@ -16,4 +16,4 @@ permalink: /privacy/
   <p>Pages embed only fonts from Google Fonts; no other third-party content is loaded.</p>
 
   <p>Questions: <span class="mono">research@stonebrookeinstitute.org</span></p>
-</main>
+</div>

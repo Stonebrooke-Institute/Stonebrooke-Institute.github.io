@@ -4,7 +4,7 @@ title: "Data"
 description: "Cleaned, de-identified data and machine-readable results accompanying Stonebrooke Institute for Life Sciences preprints."
 ---
 
-<main class="wrap newpage">
+<div class="newpage">
   <div class="lede">
     <div class="tally">
       All data <span class="count">2</span><br>
@@ -34,12 +34,11 @@ description: "Cleaned, de-identified data and machine-readable results accompany
 
   <h2>Provenance</h2>
   <ul>
-    <li>Input data: <span class="mono">GSE332630</span> and <span class="mono">GSE277083</span> (NCBI Gene Expression Omnibus).</li>
-    <li>Analysis code: <span class="mono">scripts/ewings/q_ew2_es002.py</span> (commit f6acfa9).</li>
-    <li>Analysis plan: <span class="mono">research-questions/ewings/Q-EW2-es002-module-transition-design.md</span> (commit 08f9df5).</li>
-    <li>No new data were generated; no controlled-access data are included.</li>
+    <li>Each bundle documents its own inputs, code commit and analysis plan on its page above.</li>
+    <li>All input data are public (NCBI Gene Expression Omnibus); no controlled-access or patient-level data are included.</li>
+    <li>No new data were generated.</li>
   </ul>
 
   <h2>Reuse</h2>
   <p>Provided as-is for reproducibility. Cite the associated preprint and the original GEO series when reusing.</p>
-</main>
+</div>

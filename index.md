@@ -14,19 +14,18 @@ description: "Stonebrooke Institute for Life Sciences is an independent research
 <section class="statement wrap">
   <span class="label">Mission</span>
   <p class="big">To make biological discovery trustworthy &mdash; and to use it to design better medicines.</p>
-  <p style="max-width:72ch">Biology now produces claims faster than it can check them. Stonebrooke is an independent research institute that discovers biological states and mechanisms, designs the models and datasets that make them usable, and tests both against independent patient cohorts &mdash; so what we publish about disease holds up when someone else tests it. We work in the open where we can, and publish what fails as carefully as what works.</p>
-  <span class="label" style="display:block;margin-top:56px">Where we are going</span>
-  <ul style="max-width:72ch;padding-left:20px;color:var(--chalk);margin-top:20px">
-    <li style="margin-bottom:10px">A virtual cell you can trust: models of cellular response whose limits are measured, not assumed.</li>
-    <li style="margin-bottom:10px">A map of disease states across human cancer: every state we can find, and where it transports.</li>
-    <li style="margin-bottom:10px">Medicines designed from state maps: targets and neoantigens chosen because a state says so.</li>
-    <li style="margin-bottom:10px">A theory of learning in circuit form: connectome-constrained laws that predict plasticity across animals.</li>
-    <li style="margin-bottom:10px">Clean data for everyone: a public provenance map of the literature's cohorts.</li>
+  <p class="txt">Biology now produces claims faster than it can check them. Stonebrooke is an independent research institute that discovers biological states and mechanisms, designs the models and datasets that make them usable, and tests both against independent patient cohorts &mdash; so what we publish about disease holds up when someone else tests it. We work in the open where we can, and publish what fails as carefully as what works.</p>
+  <span class="label next">Where we are going</span>
+  <ul class="goals">
+    <li>A virtual cell you can trust: models of cellular response whose limits are measured, not assumed.</li>
+    <li>A map of disease states across human cancer: every state we can find, and where it transports.</li>
+    <li>Medicines designed from state maps: targets and neoantigens chosen because a state says so.</li>
+    <li>A theory of learning in circuit form: connectome-constrained laws that predict plasticity across animals.</li>
+    <li>Clean data for everyone: a public provenance map of the literature's cohorts.</li>
   </ul>
-  <span class="label" style="display:block;margin-top:56px">How our work is checked</span>
-  <p style="max-width:72ch">Every claim is pre-registered before it is tested, fixed in a hashed design the analysis refuses to run without. A separate reviewer independently re-derives the numbers from the records. Bars are never moved after seeing data, and negatives are published with the same care as positives. Stonebrooke is an independent research and translation institute running five permanent programmes on one shared computational foundation.</p>
-  <a class="u mono" href="#research">Explore our research</a>
-  &nbsp;&nbsp;<a class="u mono" href="#contact">Partner with us</a>
+  <span class="label next">How our work is checked</span>
+  <p class="txt">Every claim is pre-registered before it is tested, fixed in a hashed design the analysis refuses to run without. A separate reviewer independently re-derives the numbers from the records. Bars are never moved after seeing data, and negatives are published with the same care as positives. Stonebrooke is an independent research and translation institute running five permanent programmes on one shared computational foundation.</p>
+  <p class="cta"><a class="u mono" href="#research">Explore our research</a><a class="u mono" href="#contact">Partner with us</a></p>
 </section>
 
 <main id="research" class="wrap">
@@ -69,7 +68,7 @@ description: "Stonebrooke Institute for Life Sciences is an independent research
 
   <section class="section">
     <div class="hd"><h2>Capabilities</h2><span class="label">Shared infrastructure</span></div>
-    <p style="max-width:72ch;color:var(--chalk);margin-bottom:36px">Every programme is supported by shared technical infrastructure designed to move discoveries from hypothesis to experimental validation without false positives.</p>
+    <p class="intro">Every programme is supported by shared technical infrastructure designed to move discoveries from hypothesis to experimental validation without false positives.</p>
     <div class="grid">
       <div class="item"><div class="name">Target &amp; antigen discovery</div><div class="meta">Single-cell transcriptomics, structural modelling and clinical survival data integrated to identify state-specific oncology targets and calibrated neoantigen candidates.</div></div>
       <div class="item"><div class="name">Out-of-sample clinical validation</div><div class="meta">Pre-registered before analysis, then tested against the deduplicated cohort ledger for true generalisation across independent populations.</div></div>
@@ -84,17 +83,17 @@ description: "Stonebrooke Institute for Life Sciences is an independent research
     <div class="hd"><h2>Publications</h2><a class="u mono" href="/preprints/">All preprints</a></div>
     <div class="grid">
       <div class="item">
-        <div class="name"><a href="/preprints/ES-002/ES_002.pdf">Continuous transcriptional axes in Ewing sarcoma</a></div>
+        <div class="name"><a href="/preprints/ES-002/ES_002.pdf">Ewing sarcoma transcriptional states are continuous, near-independent axes rather than fixed subclones</a></div>
         <div class="cat">ES-002 &middot; 2026</div>
-        <div class="meta">arXiv:2612.19117</div>
+        <div class="meta"><a class="u" href="https://arxiv.org/abs/2612.19117">arXiv:2612.19117</a></div>
       </div>
       <div class="item">
-        <div class="name"><a href="/preprints/ES-004/ES_004.pdf">Surface antigen variation across Ewing tumour states</a></div>
+        <div class="name"><a href="/preprints/ES-004/ES_004.pdf">State-resolved RNA expression of candidate surface antigens in Ewing sarcoma</a></div>
         <div class="cat">ES-004 &middot; 2026</div>
         <div class="meta">Preprint</div>
       </div>
       <div class="item">
-        <div class="name"><a href="/preprints/ES-007/ES_007.pdf">FET fusion structure and Ewing transcriptomics</a></div>
+        <div class="name"><a href="/preprints/ES-007/ES_007.pdf">An exploration of JAK1/STAT6/GAS6/TAM expression module associated with relative doxorubicin resistance in Ewing sarcoma cell lines</a></div>
         <div class="cat">ES-007 &middot; 2026</div>
         <div class="meta">Preprint</div>
       </div>
@@ -107,12 +106,12 @@ description: "Stonebrooke Institute for Life Sciences is an independent research
   <div class="wrap">
     <div class="label">Translation &amp; Partnerships</div>
     <p class="big">Advancing science into the clinic and the lab.</p>
-    <p style="color:var(--chalk);max-width:56ch">Stonebrooke pairs internal research programmes with collaborations across biotechnology, pharmaceuticals and academic medicine.</p>
+    <p class="blurb">Stonebrooke pairs internal research programmes with collaborations across biotechnology, pharmaceuticals and academic medicine.</p>
     <div class="nums">
-      <div><div class="k mono">Therapeutic &amp; target co-development</div><div style="margin-top:8px;color:var(--chalk)">With wet laboratories and biopharma teams to validate high-conviction oncology targets, state-dependent vulnerabilities and engineered neoantigen candidates.</div></div>
-      <div><div class="k mono">Data &amp; benchmark licensing</div><div style="margin-top:8px;color:var(--chalk)">Deduplicated clinical cohorts, provenance maps and calibrated synthetic datasets for organizations developing biological AI models.</div></div>
-      <div><div class="k mono">Independent diligence &amp; evaluation</div><div style="margin-top:8px;color:var(--chalk)">Pre-registered, out-of-sample evaluations for R&amp;D teams and life-sciences investors assessing biomarkers, perturbation models and target-discovery platforms.</div></div>
-      <div><div class="k mono">Institute</div><div style="margin-top:8px;color:var(--chalk)">Independent research and translation institute founded in 2026, focused on long-horizon questions in molecular design, cellular modelling and human disease.</div></div>
+      <div><div class="k mono">Therapeutic &amp; target co-development</div><div class="kdesc">With wet laboratories and biopharma teams to validate high-conviction oncology targets, state-dependent vulnerabilities and engineered neoantigen candidates.</div></div>
+      <div><div class="k mono">Data &amp; benchmark licensing</div><div class="kdesc">Deduplicated clinical cohorts, provenance maps and calibrated synthetic datasets for organizations developing biological AI models.</div></div>
+      <div><div class="k mono">Independent diligence &amp; evaluation</div><div class="kdesc">Pre-registered, out-of-sample evaluations for R&amp;D teams and life-sciences investors assessing biomarkers, perturbation models and target-discovery platforms.</div></div>
+      <div><div class="k mono">Institute</div><div class="kdesc">Independent research and translation institute founded in 2026, focused on long-horizon questions in molecular design, cellular modelling and human disease.</div></div>
     </div>
   </div>
 </section>

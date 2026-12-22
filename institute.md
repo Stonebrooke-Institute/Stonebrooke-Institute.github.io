@@ -5,7 +5,7 @@ description: "Stonebrooke Institute for Life Sciences - an independent research 
 permalink: /institute/
 ---
 
-<main class="wrap newpage">
+<div class="newpage">
   <div class="label mono">About Stonebrooke</div>
   <p class="stmt">Stonebrooke Institute for Life Sciences</p>
 
@@ -26,4 +26,4 @@ permalink: /institute/
   <p>Research and wet-lab collaborations: <span class="mono">research@stonebrookeinstitute.org</span><br>
   Data licensing and partnerships: <span class="mono">partnerships@stonebrookeinstitute.org</span><br>
   Open repositories: <a class="u" href="https://github.com/Stonebrooke-Institute">github.com/Stonebrooke-Institute</a></p>
-</main>
+</div>

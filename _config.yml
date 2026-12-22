@@ -4,9 +4,11 @@ lang: en
 author: Stonebrooke Institute for Life Sciences
 url: https://stonebrookeinstitute.org
 baseurl: ""
-theme: jekyll-theme-minimal
-show_downloads: false
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+
+# The site homepage is index.md; the repository README is not a site page.
+exclude:
+  - README.md

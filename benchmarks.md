@@ -5,7 +5,7 @@ description: "The benchmarks, tolerances and provenance records Stonebrooke buil
 permalink: /benchmarks/
 ---
 
-<main class="wrap newpage">
+<div class="newpage">
   <div class="label mono">Benchmarks &amp; audits</div>
   <p class="stmt">The yardsticks we build, and what they have said so far.</p>
 
@@ -26,4 +26,4 @@ permalink: /benchmarks/
 
   <h2>Availability</h2>
   <p>Benchmark definitions and preprints are open; records, licence tables and evaluation runs are available under partnership (<span class="mono">partnerships@stonebrookeinstitute.org</span>). Nothing here is a clinical or diagnostic claim.</p>
-</main>
+</div>

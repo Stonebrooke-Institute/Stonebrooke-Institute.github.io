@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#242521">
 {% seo %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..600&family=M+PLUS+1+Code:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/seal.svg' | relative_url }}">
@@ -13,21 +15,42 @@
 <a class="skip mono" href="#content">Skip to content</a>
 <header>
   <div class="wrap bar">
-    <nav><a href="/">Research</a><a href="/capabilities/">Capabilities</a><a href="/preprints/">Publications</a></nav>
-    <div class="wordmark">Stonebrooke Institute</div>
-    <div class="util"><a href="/translation/">Translation</a><a href="/institute/">Institute</a></div>
+    <nav aria-label="Research">
+      <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Research</a>
+      <a href="/capabilities/"{% if page.url == "/capabilities/" %} aria-current="page"{% endif %}>Capabilities</a>
+      <a href="/preprints/"{% if page.url == "/preprints/" %} aria-current="page"{% endif %}>Publications</a>
+    </nav>
+    <a class="wordmark" href="/">Stonebrooke Institute</a>
+    <div class="util">
+      <a href="/translation/"{% if page.url == "/translation/" %} aria-current="page"{% endif %}>Translation</a>
+      <a href="/institute/"{% if page.url == "/institute/" %} aria-current="page"{% endif %}>Institute</a>
+    </div>
   </div>
 </header>
 
 {% if page.url == '/' %}<div id="content">
 {{ content }}
-</div>{% else %}<main class="wrap subpage"><div class="pagehead"><h1>{{ page.title }}</h1></div>{{ content }}</main>{% endif %}
+</div>{% else %}<main id="content" class="wrap subpage">
+{%- comment -%}README pages already render their first heading as a title; don't repeat it.{%- endcomment -%}
+{%- assign content_lead = content | strip | slice: 0, 3 -%}
+{% if page.title and content_lead != '<h1' %}<div class="pagehead"><h1>{{ page.title }}</h1></div>{% endif %}
+{{ content }}
+</main>{% endif %}
 
 <footer>
   <div class="wrap foot">
     <span class="mono">Stonebrooke Institute for Life Sciences</span>
-    <span class="mono"><a href="/programmes/">Programmes</a> &middot; <a href="/capabilities/">Capabilities</a> &middot; <a href="/benchmarks/">Benchmarks</a> &middot; <a href="/journal/">Journal</a> &middot; <a href="/faq/">FAQ</a>  &middot; <a href="/privacy/">Privacy</a></span>
-    <span class="mono"><a href="https://github.com/Stonebrooke-Institute">GitHub</a> &middot; 2026</span>
+    <span class="mono foot-links">
+      <a href="/programmes/">Programmes</a> &middot;
+      <a href="/capabilities/">Capabilities</a> &middot;
+      <a href="/benchmarks/">Benchmarks</a> &middot;
+      <a href="/journal/">Journal</a> &middot;
+      <a href="/data/">Data</a> &middot;
+      <a href="/roadmap/">Open problems</a> &middot;
+      <a href="/faq/">FAQ</a> &middot;
+      <a href="/privacy/">Privacy</a>
+    </span>
+    <span class="mono"><a href="https://github.com/Stonebrooke-Institute">GitHub</a> &middot; {{ site.time | date: '%Y' }}</span>
   </div>
 </footer>
 </body>

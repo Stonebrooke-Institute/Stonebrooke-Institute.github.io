@@ -5,7 +5,7 @@ description: "How to work with Stonebrooke Institute: wet-lab co-development, da
 permalink: /translation/
 ---
 
-<main class="wrap newpage">
+<div class="newpage">
   <div class="label mono">Translation</div>
   <p class="stmt">Advancing science into the clinic and the lab.</p>
   <p>Stonebrooke pairs internal research programmes with collaborations across biotechnology, pharmaceuticals and academic medicine. We are small by design, and we say exactly what a partner gets.</p>
@@ -39,4 +39,4 @@ permalink: /translation/
   <h2>Contact</h2>
   <p>Therapeutic &amp; wet-lab collaborations: <span class="mono">research@stonebrookeinstitute.org</span><br>
   Data licensing &amp; partnerships: <span class="mono">partnerships@stonebrookeinstitute.org</span></p>
-</main>
+</div>
