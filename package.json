@@ -1,0 +1,32 @@
+{
+  "name": "stonebrooke-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Stonebrooke Institute for Life Sciences — pre-rendered editorial research website.",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "tsc --noEmit && vite build && vite build --ssr src/entry-server.tsx --outDir .prerender && node scripts/prerender.mjs",
+    "start": "node scripts/start.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "check:dist": "node scripts/check-dist.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "python tests/browser-motion.test.py"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

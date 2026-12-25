@@ -1,0 +1,9 @@
+packages: []
+# A flat node_modules tree keeps pnpm installs reproducible on Windows, where
+# Node can otherwise fail to resolve dependencies through pnpm's junctions
+# (TypeScript 7's native compiler, Vite's rolldown, and their platform binaries).
+nodeLinker: hoisted
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - vite@8.4.4

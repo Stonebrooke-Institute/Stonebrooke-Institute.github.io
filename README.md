@@ -1,35 +1,125 @@
-# Stonebrooke Institute for Life Sciences
+# Stonebrooke Institute for Life Sciences — website
 
-Stonebrooke Institute for Life Sciences is an independent computational biology research organization. We use biological data, published research and reproducible computational methods to investigate unanswered questions in biology and human disease.
+The institute's public website: an editorial, ink-and-bone research site built as a
+pre-rendered React application. Sixteen routes are compiled to static HTML with their own
+titles, descriptions and canonical URLs, and the same sources power the interactive Atlas,
+the cinematic home page and an accessible FAQ.
 
-## What we aim to do
+## Stack
 
-- Investigate how protein architecture and molecular behavior contribute to disease, with an initial focus on Ewing sarcoma and the EWS::FLI1 fusion oncoprotein.
-- Connect molecular and cellular observations with disease progression and clinical outcomes.
-- Develop and evaluate methods for generating high-quality synthetic biological data with demonstrated downstream utility.
-- Identify previously unrecognized biological relationships that generate testable hypotheses.
-- Publish credible scientific contributions, including negative and bounded results, with explicit uncertainty.
+- **React 19 + TypeScript** for the interface.
+- **Vite 8** for the client bundle and the pre-render pass.
+- **Express 5** only as a small local/production file server and `/api/health` probe.
+- **No database, no server-side state and no runtime secrets.** The earlier event-ticketing
+  backend inherited from a template has been removed.
 
-## Principles
+## Quick start
 
-- **Evidence before conclusions.** Predictions, computational outputs, published observations and validated findings are clearly distinguished.
-- **Reproducibility.** Every important result is traceable to its source data, code, software environment, model, parameters and execution configuration.
-- **Independent validation.** Models are evaluated on data not used to train, tune or select them.
-- **Biological plausibility.** A statistically impressive result is not necessarily a meaningful biological discovery.
-- **Uncertainty transparency.** Limitations, contradictory evidence and negative results are documented.
-- **Scientific originality.** We establish what existing research has already shown before claiming novelty.
+Requires **Node.js 22.18 or newer** (Node 22.21 used here) and **pnpm 11.25**.
+With Corepack: `corepack enable && corepack prepare pnpm@11.25.0 --activate`.
 
-## Research strata
+```sh
+pnpm install
+pnpm dev          # http://localhost:3000, Vite HMR through Express
+```
 
-1. **Protein dysfunction and disease mechanisms.** Protein biology, intrinsically disordered proteins, fusion proteins and disease-associated protein dysfunction.
-3. **Disease progression and molecular-to-clinical translation.** Connecting molecular and cellular observations with disease development, progression and clinical outcomes.
-3. **Synthetic biological data.** Biological data generation, statistical and biological fidelity, privacy and downstream utility.
-4. **General biological discovery.** Computational identification of previously unrecognized biological relationships that generate new, testable hypotheses.
+There is no `.env` to create. `PORT` (default `3000`) and `HOST` (default `0.0.0.0`)
+configure the Node server.
+
+## Build and verify
+
+```sh
+pnpm build        # type-check, client bundle, SSR bundle, pre-render, sitemap, robots.txt
+pnpm check:dist   # asserts every sitemap route has HTML, metadata and unbroken local links
+pnpm test         # 23 Node tests for the Atlas parser and motion helpers
+pnpm start        # serve dist/ on http://localhost:3000 (Node, production mode)
+```
+
+`pnpm build` writes only static files to `dist/`. Every route gets a directory with its own
+`index.html`, plus `404.html`, `sitemap.xml`, `robots.txt`, hashed assets in `assets/` and
+downloadable papers/data in `preprints/`, `data/`, `code/` and `media/`. The build defaults
+the canonical origin to `https://stonebrookeinstitute.org`; set `SITE_URL` to change it:
+
+```sh
+SITE_URL=https://www.example.org pnpm build
+```
+
+PowerShell: `$env:SITE_URL = 'https://www.example.org'; pnpm build`.
+
+Browser regression tests use Python Playwright and a running server:
+
+```sh
+pnpm build && pnpm start
+# in a second terminal
+TEST_BASE_URL=http://127.0.0.1:3000 pnpm test:browser
+```
+
+Set `TEST_BROWSER_PATH` to force a specific Chromium executable. The suite is read-only.
+Against the production build it runs all seven tests; the packaging/download assertions are
+skipped against the dev server, which serves unrendered HTML.
+
+## Project layout
+
+```
+src/
+  App.tsx                 shell, navigation, skip link, route rendering
+  main.tsx                hydrates pre-rendered HTML, or mounts in dev
+  entry-server.tsx        renderToString entry used by the pre-render pass
+  lib/routes.ts           single source of truth for paths, titles, descriptions
+  lib/atlas.ts            Atlas SVG parser and geometry helpers
+  lib/motionMath.ts       pure hero/figure motion math
+  components/             hero, chapter rail, animated figures, FAQ, interactive Atlas
+  pages/                  Home, Research, Institute and record pages
+  styles.css, motion.css  design system and motion layer
+server/index.mjs          Express: Vite middleware in dev, dist/ + 404.html in production
+scripts/
+  dev.mjs, start.mjs      cross-platform entry points (set NODE_ENV)
+  prerender.mjs           injects rendered markup and per-route metadata into dist/
+  check-dist.mjs          post-build integrity check
+public/
+  preprints/              the three published PDFs and their LaTeX sources
+  data/                   machine-readable results for ES-002 and ES-004
+  code/ewing-es004/       archival analysis code for ES-004
+  media/atlas-v2.svg      supplied Atlas artwork
+  og-image.png            1200×630 social preview generated from the home hero
+  CNAME                   custom domain for GitHub Pages (stonebrookeinstitute.org)
+  _headers                security and cache headers for Cloudflare Pages / Netlify
+  icon.svg, icon.png      emblem
+tests/                    Node unit tests and the Playwright browser suite
+deploy/nginx.conf         nginx config for the Docker image
+Dockerfile                multi-stage build → static nginx image
+```
+
+### Adding or changing a route
+
+Routes live in `src/lib/routes.ts` (`ROUTES`). Each entry has `path`, `title` and
+`description`; `PRERENDER_ROUTES` feeds the build, sitemap and metadata injection. A route
+also needs a branch in `App.tsx` and its page component. Unknown paths fall through to the
+NotFound view, served from `404.html` with HTTP status 404.
+
+### Assets and provenance
+
+The preprint PDFs, LaTeX sources, datasets and code were carried over from the previous
+public site (kept locally, untracked, in `_previous-site/` for reference). Both dataset
+files were re-hashed after copying and match the checksums printed on their record pages:
+
+- `q_ew2_es002.json` — `f0e1649d…66e8f4`
+- `q_ew4_es004.json` — `9be12c59…7efdd9`
+
+The ES-004 record previously showed a different, older working title and results summary; it
+now follows the current 12 December 2026 PDF from the previous site's repository (updated
+22 December 2026), including the revised title and key results. The downloadable ES-004 rerun
+script's own CLI usage is documented on its page. Raw GEO inputs are not redistributed.
+
+## Deployment
+
+`dist/` is a complete static site: any CDN or static host can serve it without Node,
+rewrites or a database. See [DEPLOYMENT.md](DEPLOYMENT.md) for Cloudflare Pages, Netlify,
+Vercel, GitHub Pages, Docker and plain Node instructions, plus a launch checklist.
 
 ## Status
 
-Research-first and non-commercial. We begin with procured datasets and published research, and pursue collaborations with universities, non-for-profits, academic laboratories and experimental research groups. Wet-lab infrastructure is a possible long-term expansion.
-
-## Contact
-
-`research@stonebrookeinstitute.org`
+Content, visual direction and the scientific claims remain the institute's own. The site
+has no analytics, tracking or contact forms; enquiries use `mailto:` links. Fonts are loaded
+from Google Fonts at runtime. Current year references (2026) are written into the pages and
+should be reviewed annually.
