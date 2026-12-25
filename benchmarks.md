@@ -1,14 +1,12 @@
 ---
 layout: default
 title: "Benchmarks & Audits"
+lede: "The yardsticks we build, and what they have said so far."
 description: "The benchmarks, tolerances and provenance records Stonebrooke builds to test biological models and published evidence."
 permalink: /benchmarks/
 ---
 
-<main class="wrap newpage">
-  <div class="label mono">Benchmarks &amp; audits</div>
-  <p class="stmt">The yardsticks we build, and what they have said so far.</p>
-
+<div class="prose">
   <h2>Pairing tolerance for single-cell comparisons</h2>
   <p>The envelope within which a perturbation-model comparison remains meaningful - library depth, zero-inflation and batch mismatch measured on real data. It conditions every biology reading we make from a matched comparison, and it is the base of our licence table.</p>
 
@@ -22,8 +20,8 @@ permalink: /benchmarks/
   <p>A truth-anchored benchmark for synthetic single-cell data: which generator is safe for which downstream claim. Design frozen; the licence table is the deliverable.</p>
 
   <h2>Connectome circuits (FlyMB, CROSS-WORM)</h2>
-  <p>Pre-registered circuit benchmarks in <span class="mono">Drosophila</span> and <span class="mono">C. elegans</span>, with a measured dose-transfer law across substrates and published failures where the model does not predict behaviour.</p>
+  <p>Pre-registered circuit benchmarks in <em>Drosophila</em> and <em>C. elegans</em>, with a measured dose-transfer law across substrates and published failures where the model does not predict behaviour.</p>
 
   <h2>Availability</h2>
-  <p>Benchmark definitions and preprints are open; records, licence tables and evaluation runs are available under partnership (<span class="mono">partnerships@stonebrookeinstitute.org</span>). Nothing here is a clinical or diagnostic claim.</p>
-</main>
+  <p>Benchmark definitions and preprints are open; records, licence tables and evaluation runs are available under partnership (<a href="mailto:partnerships@stonebrookeinstitute.org">partnerships@stonebrookeinstitute.org</a>). Nothing here is a clinical or diagnostic claim.</p>
+</div>

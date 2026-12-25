@@ -3,31 +3,94 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#242521">
+<meta name="color-scheme" content="dark">
 {% seo %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..600&family=M+PLUS+1+Code:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/seal.svg' | relative_url }}">
 </head>
 <body>
-<a class="skip mono" href="#content">Skip to content</a>
+<a class="skip" href="#content">Skip to content</a>
+{%- assign p = page.url -%}
 <header>
   <div class="wrap bar">
-    <nav><a href="/">Research</a><a href="/capabilities/">Capabilities</a><a href="/preprints/">Publications</a></nav>
-    <div class="wordmark">Stonebrooke Institute</div>
-    <div class="util"><a href="/translation/">Translation</a><a href="/institute/">Institute</a></div>
+    <nav class="nav nav--start" aria-label="Research">
+      <a href="/"{% if p == "/" %} aria-current="page"{% endif %}>Research</a>
+      <a href="/programmes/"{% if p contains "/programmes/" %} aria-current="page"{% endif %}>Programmes</a>
+      <a href="/preprints/"{% if p contains "/preprints/" or p contains "/code/" %} aria-current="page"{% endif %}>Publications</a>
+      <a href="/data/"{% if p contains "/data/" %} aria-current="page"{% endif %}>Data</a>
+    </nav>
+    <a class="wordmark" href="/">Stonebrooke Institute</a>
+    <nav class="nav nav--end" aria-label="Institute">
+      <a href="/capabilities/"{% if p contains "/capabilities/" %} aria-current="page"{% endif %}>Capabilities</a>
+      <a href="/translation/"{% if p contains "/translation/" %} aria-current="page"{% endif %}>Translation</a>
+      <a href="/institute/"{% if p contains "/institute/" %} aria-current="page"{% endif %}>Institute</a>
+    </nav>
   </div>
 </header>
 
-{% if page.url == '/' %}<div id="content">
+{% if page.url == '/' %}<main id="content">
 {{ content }}
-</div>{% else %}<main class="wrap subpage"><div class="pagehead"><h1>{{ page.title }}</h1></div>{{ content }}</main>{% endif %}
+</main>{% else %}{%- assign content_lead = content | strip | slice: 0, 3 -%}<main id="content" class="wrap subpage{% if content_lead == '<h1' %} record-page{% endif %}">
+{%- comment -%}README-backed pages already render their first heading as a title; don't repeat it.{%- endcomment -%}
+{% if page.title and content_lead != '<h1' %}
+<div class="page-head">
+  <h1>{{ page.title }}</h1>
+  {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+</div>
+{% elsif content_lead == '<h1' %}
+<div class="backlink">
+  {%- if p contains "/preprints/" -%}<a href="/preprints/">&larr; All publications</a>
+  {%- elsif p contains "/data/" -%}<a href="/data/">&larr; All data</a>
+  {%- elsif p contains "/code/" -%}<a href="/preprints/">&larr; Publications</a>
+  {%- else -%}<a href="/">&larr; Research</a>
+  {%- endif -%}
+</div>
+{% endif %}
+{{ content }}
+</main>{% endif %}
 
 <footer>
   <div class="wrap foot">
-    <span class="mono">Stonebrooke Institute for Life Sciences</span>
-    <span class="mono"><a href="/programmes/">Programmes</a> &middot; <a href="/capabilities/">Capabilities</a> &middot; <a href="/benchmarks/">Benchmarks</a> &middot; <a href="/journal/">Journal</a> &middot; <a href="/faq/">FAQ</a>  &middot; <a href="/privacy/">Privacy</a></span>
-    <span class="mono"><a href="https://github.com/Stonebrooke-Institute">GitHub</a> &middot; 2026</span>
+    <div class="foot-brand">
+      <a class="wordmark" href="/">Stonebrooke Institute</a>
+      <p>Independent research and translation institute for computational biology. United States &middot; Est. 2026.</p>
+      <div class="foot-contact">
+        <a href="mailto:research@stonebrookeinstitute.org">research@stonebrookeinstitute.org</a>
+        <a href="mailto:partnerships@stonebrookeinstitute.org">partnerships@stonebrookeinstitute.org</a>
+        <a href="https://github.com/Stonebrooke-Institute">GitHub</a>
+      </div>
+    </div>
+    <nav class="foot-cols" aria-label="Site">
+      <div class="foot-col">
+        <span class="label">Research</span>
+        <a href="/">Research</a>
+        <a href="/programmes/">Programmes</a>
+        <a href="/capabilities/">Capabilities</a>
+        <a href="/benchmarks/">Benchmarks</a>
+        <a href="/roadmap/">Open problems</a>
+      </div>
+      <div class="foot-col">
+        <span class="label">Publications</span>
+        <a href="/preprints/">Publications</a>
+        <a href="/data/">Data</a>
+        <a href="/journal/">Journal</a>
+      </div>
+      <div class="foot-col">
+        <span class="label">Institute</span>
+        <a href="/institute/">Institute</a>
+        <a href="/translation/">Translation</a>
+        <a href="/faq/">FAQ</a>
+        <a href="/privacy/">Privacy</a>
+      </div>
+    </nav>
+    <div class="foot-legal">
+      <span>&copy; {{ site.time | date: '%Y' }} Stonebrooke Institute for Life Sciences</span>
+      <span>Independent &middot; United States</span>
+    </div>
   </div>
 </footer>
 </body>

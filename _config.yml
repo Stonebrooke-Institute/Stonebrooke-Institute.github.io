@@ -1,12 +1,16 @@
 title: Stonebrooke Institute for Life Sciences
+tagline: Independent research and translation institute for computational biology
 description: "Stonebrooke Institute for Life Sciences is an independent computational biology research organization investigating protein dysfunction, disease progression, synthetic biological data and general biological discovery with reproducible computational methods."
 lang: en
 author: Stonebrooke Institute for Life Sciences
 url: https://stonebrookeinstitute.org
 baseurl: ""
-theme: jekyll-theme-minimal
-show_downloads: false
+logo: /assets/img/seal.svg
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+
+# The site homepage is index.md; the repository README is not a site page.
+exclude:
+  - README.md
