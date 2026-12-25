@@ -1,5 +1,0 @@
-# robots.txt for Stonebrooke Institute (https://stonebrookeinstitute.org/)
-User-agent: *
-Allow: /
-
-Sitemap: https://stonebrookeinstitute.org/sitemap.xml

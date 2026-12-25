@@ -1,0 +1,13 @@
+# Build context for the production image.
+node_modules
+dist
+.prerender
+.cache
+.git
+.github
+_previous-site
+playwright-report
+test-results
+**/__pycache__
+.env
+.env.*
