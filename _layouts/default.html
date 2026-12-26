@@ -3,32 +3,109 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% seo %}
+<title>{{ page.title | default: site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<meta name="author" content="Stonebrooke Institute">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..600&family=M+PLUS+1+Code:wght@300;400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400&family=Public+Sans:wght@300;400;500&display=swap">
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/seal.svg' | relative_url }}">
 </head>
 <body>
-<a class="skip mono" href="#content">Skip to content</a>
-<header>
-  <div class="wrap bar">
-    <nav><a href="/">Research</a><a href="/capabilities/">Capabilities</a><a href="/preprints/">Publications</a></nav>
-    <div class="wordmark">Stonebrooke Institute</div>
-    <div class="util"><a href="/translation/">Translation</a><a href="/institute/">Institute</a></div>
-  </div>
+{% assign p = page.url %}
+<header class="site-header{% if p != '/' %} is-scrolled{% endif %}" id="site-header" data-home="{% if p == '/' %}true{% else %}false{% endif %}">
+  <a href="/" class="site-brand" aria-label="Stonebrooke Institute home"><span class="wordmark"><span class="wordmark-name">Stonebrooke</span><span class="wordmark-descriptor">Institute for Life Sciences</span></span></a>
+  <nav aria-label="Main navigation" class="desktop-nav">
+    <a href="/programmes/" class="nav-link"{% if p == '/programmes/' %} aria-current="page"{% endif %}>Programmes</a>
+    <a href="/preprints/" class="nav-link"{% if p == '/preprints/' %} aria-current="page"{% endif %}>Preprints</a>
+    <a href="/institute/" class="nav-link"{% if p == '/institute/' %} aria-current="page"{% endif %}>Institute</a>
+    <a href="/contact/" class="nav-link"{% if p == '/contact/' %} aria-current="page"{% endif %}>Contact</a>
+  </nav>
+  <button type="button" class="mobile-menu" id="mobile-menu-open" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu-layer">
+    <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+  </button>
 </header>
+<div class="mobile-menu-layer" id="mobile-menu-layer" hidden>
+  <div class="mobile-menu-backdrop" data-menu-close></div>
+  <aside class="review-menu" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="review-menu-head">
+      <div><h2>Stonebrooke</h2><p class="micro muted">Institute for Life Sciences</p></div>
+      <button type="button" class="review-menu-close" id="mobile-menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <nav aria-label="Mobile navigation">
+      <a href="/programmes/">Programmes<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a href="/preprints/">Preprints<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a href="/institute/">Institute<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a href="/contact/">Contact<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </nav>
+  </aside>
+</div>
 
-{% if page.url == '/' %}<div id="content">
 {{ content }}
-</div>{% else %}<main class="wrap subpage"><div class="pagehead"><h1>{{ page.title }}</h1></div>{{ content }}</main>{% endif %}
 
-<footer>
-  <div class="wrap foot">
-    <span class="mono">Stonebrooke Institute for Life Sciences</span>
-    <span class="mono"><a href="/programmes/">Programmes</a> &middot; <a href="/capabilities/">Capabilities</a> &middot; <a href="/benchmarks/">Benchmarks</a> &middot; <a href="/journal/">Journal</a> &middot; <a href="/faq/">FAQ</a>  &middot; <a href="/privacy/">Privacy</a></span>
-    <span class="mono"><a href="https://github.com/Stonebrooke-Institute">GitHub</a> &middot; 2026</span>
+<footer class="site-footer">
+  <div class="footer-top">
+    <a href="/" aria-label="Stonebrooke Institute home"><span class="wordmark"><span class="wordmark-name">Stonebrooke</span><span class="wordmark-descriptor">Institute for Life Sciences</span></span></a>
+    <p>Computational discovery and design for living systems.</p>
+    <div class="footer-contact">
+      <span class="micro muted">Contact</span>
+      <a href="mailto:research@stonebrookeinstitute.org">Discovery collaborations ↗</a>
+      <a href="mailto:partnerships@stonebrookeinstitute.org">Data and partnerships ↗</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Stonebrooke Institute for Life Sciences</span>
+    <nav aria-label="Footer navigation">
+      <a href="/programmes/">Programmes</a>
+      <a href="/preprints/">Preprints</a>
+      <a href="/institute/">Institute</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <a href="https://github.com/Stonebrooke-Institute" target="_blank" rel="noreferrer">GitHub ↗</a>
   </div>
 </footer>
+<script>
+(function () {
+  var header = document.getElementById('site-header');
+  if (header) {
+    var home = header.getAttribute('data-home') === 'true';
+    var update = function () {
+      if (window.scrollY > 24) header.classList.add('is-scrolled');
+      else if (home) header.classList.remove('is-scrolled');
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+  }
+  var openBtn = document.getElementById('mobile-menu-open');
+  var layer = document.getElementById('mobile-menu-layer');
+  if (openBtn && layer) {
+    var closeBtn = document.getElementById('mobile-menu-close');
+    var setOpen = function (open) {
+      layer.hidden = !open;
+      openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.body.classList.toggle('menu-open', open);
+      if (open && closeBtn) closeBtn.focus();
+      else if (!open) openBtn.focus();
+    };
+    openBtn.addEventListener('click', function () { setOpen(true); });
+    if (closeBtn) closeBtn.addEventListener('click', function () { setOpen(false); });
+    layer.addEventListener('click', function (e) {
+      var t = e.target;
+      if (t === layer || (t && t.getAttribute && t.getAttribute('data-menu-close') !== null)) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !layer.hidden) setOpen(false);
+    });
+  }
+})();
+</script>
 </body>
 </html>
